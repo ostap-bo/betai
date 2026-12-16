@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T01:40:23.854171+00:00",
-  "duration_sec": 10.3,
+  "updated_at": "2026-12-16T02:21:20.080001+00:00",
+  "duration_sec": 127.4,
   "demo": false,
   "ai": {
     "mode": "ai",
@@ -17,8 +17,8 @@
     "max_odds": 5.0,
     "min_confidence": 5
   },
-  "news_count": 113,
-  "odds_credits_left": 402,
+  "news_count": 102,
+  "odds_credits_left": 400,
   "sources": [
     {
       "league": "Україна — УПЛ",
@@ -64,7 +64,7 @@
     },
     {
       "league": "Ліга конференцій",
-      "events": 0,
+      "events": 18,
       "source": "The Odds API",
       "note": null
     },
@@ -99,5 +99,2304 @@
       "note": null
     }
   ],
-  "events": []
+  "events": [
+    {
+      "id": "1bd7aa1e3f60563a1a32de29f80587e9",
+      "league_name": "Ліга конференцій",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "home": "Inter Club d'Escaldes",
+      "away": "AGF Aarhus",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 5.8,
+            "book": "Unibet (NL)",
+            "avg": 5.299,
+            "n": 15
+          },
+          "draw": {
+            "best": 4.7,
+            "book": "Betfair",
+            "avg": 4.352,
+            "n": 15
+          },
+          "away": {
+            "best": 1.59,
+            "book": "1xBet",
+            "avg": 1.549,
+            "n": 15
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.63,
+            "book": "LeoVegas (SE)",
+            "avg": 1.584,
+            "n": 7
+          },
+          "under": {
+            "best": 2.46,
+            "book": "Matchbook",
+            "avg": 2.326,
+            "n": 7
+          }
+        }
+      },
+      "news": [
+        {
+          "title": "Football Daily | Hold the back page! The Fifa Intercontinental Cup final is upon us!",
+          "summary": "Sign up now! Sign up now! Sign up now? Sign up now! A competition so high-profile and prestigious that the majority of English football fans aren’t aware its final is being played on Wednesday, the Fifa Intercontinental Cup has been quietly rumbling away since August. Dreamed up as an annual consolation prize after the Club World Cup was inflated into a quadrennial behemoth very few people are int",
+          "link": "https://www.theguardian.com/football/2026/dec/15/fifa-intercontinental-cup-final-football-daily-newsletter",
+          "published": "2026-12-15T13:52:26+00:00",
+          "source": "Football | The Guardian"
+        },
+        {
+          "title": "Folding clubs, pro-rel plans and $25m expansion fees: has USL become soccer’s wild west?",
+          "summary": "The organization overseeing the US lower divisions has lost five clubs this offseason, prompting deep internal concerns Tommy McCabe knows what it’s like to live the life of a journeyman in American soccer. Over the course of an eight-year playing career, the 28-year-old has plied his trade for nine clubs across MLS and the lower-division leagues of the USL. McCabe will tell you that for the most ",
+          "link": "https://www.theguardian.com/football/2026/dec/15/usl-club-folding-business-model-oakland-roots",
+          "published": "2026-12-15T10:00:17+00:00",
+          "source": "Football | The Guardian"
+        },
+        {
+          "title": "Sullivan and Hall show the kids are alright as USMNT thrash Jamaica to round out 2026",
+          "summary": "USA beat Jamaica 4-0 in Fort Lauderdale USMNT teenagers score three goals between them Steve Cherundolo wins first match in charge of US The US men put a bow on 2026 by doing what the women’s national team couldn’t with far greater stakes at play: notch a win over Jamaica. Interim coach Steve Cherundolo won his first match at the helm of the team he represented on 87 occasions with an entertaining",
+          "link": "https://www.theguardian.com/football/2026/dec/13/usa-jamaica-friendly-cavan-sullivan-julian-hall",
+          "published": "2026-12-14T00:16:03+00:00",
+          "source": "Football | The Guardian"
+        },
+        {
+          "title": "Kane is crowned BBC's Sports Personality of the Year",
+          "summary": "England captain Harry Kane ends the year with another award, as he's crowned BBC Sports Personality of the Year 2026, with British sprinter Amy Hunt in second and Team GB's skeleton racer Matt Weston in third.",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cwz0kz3gjlp5o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-13T20:11:30+00:00",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "‘I used to see these managers on TV. Now I’m having beers with Lampard’: Sergej Jakirovic on his unlikely rise",
+          "summary": "Former Bosnia and Herzegovina international on how he led Hull’s remarkable revival from Championship strugglers to Premier League success story Nestled among the baubles, lights and typical Christmas decorations, a familiar face has been planted halfway up the tree in the reception at Hull City’s no-frills training ground. The paper cutout of Sergej Jakirovic is the handiwork of Alan, a genial se",
+          "link": "https://www.theguardian.com/football/2026/dec/13/sergej-jakirovic-rise-hull-city",
+          "published": "2026-12-13T08:00:03+00:00",
+          "source": "Football | The Guardian"
+        }
+      ],
+      "model_probs": {},
+      "market_probs": {
+        "home": 0.1774,
+        "draw": 0.2159,
+        "away": 0.6067,
+        "over": 0.5949,
+        "under": 0.4051
+      },
+      "base_probs": {
+        "home": 0.1774,
+        "draw": 0.2159,
+        "away": 0.6067,
+        "over": 0.5949,
+        "under": 0.4051
+      },
+      "final_probs": {
+        "home": 0.1774,
+        "draw": 0.2159,
+        "away": 0.6067,
+        "over": 0.5949,
+        "under": 0.4051
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 5.8,
+          "book": "Unibet (NL)",
+          "avg_price": 5.299,
+          "prob": 0.1774,
+          "edge": 0.0289
+        },
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 4.7,
+          "book": "Betfair",
+          "avg_price": 4.352,
+          "prob": 0.2159,
+          "edge": 0.0147
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 2.46,
+          "book": "Matchbook",
+          "avg_price": 2.326,
+          "prob": 0.4051,
+          "edge": -0.0035
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.63,
+          "book": "LeoVegas (SE)",
+          "avg_price": 1.584,
+          "prob": 0.5949,
+          "edge": -0.0303
+        },
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 1.59,
+          "book": "1xBet",
+          "avg_price": 1.549,
+          "prob": 0.6067,
+          "edge": -0.0353
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    },
+    {
+      "id": "ed54680a77b530cac7b71cd152fb638d",
+      "league_name": "Ліга конференцій",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "home": "AS Monaco",
+      "away": "Lincoln Red Imps FC",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 1.06,
+            "book": "Betfair",
+            "avg": 1.027,
+            "n": 13
+          },
+          "draw": {
+            "best": 27.0,
+            "book": "1xBet",
+            "avg": 18.404,
+            "n": 13
+          },
+          "away": {
+            "best": 85.0,
+            "book": "1xBet",
+            "avg": 48.154,
+            "n": 13
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.14,
+            "book": "Betsson",
+            "avg": 1.14,
+            "n": 2
+          },
+          "under": {
+            "best": 5.4,
+            "book": "Nordic Bet",
+            "avg": 5.39,
+            "n": 2
+          }
+        }
+      },
+      "news": [],
+      "model_probs": {},
+      "market_probs": {
+        "home": 0.9284,
+        "draw": 0.0518,
+        "away": 0.0198,
+        "over": 0.8254,
+        "under": 0.1746
+      },
+      "base_probs": {
+        "home": 0.9284,
+        "draw": 0.0518,
+        "away": 0.0198,
+        "over": 0.8254,
+        "under": 0.1746
+      },
+      "final_probs": {
+        "home": 0.9284,
+        "draw": 0.0518,
+        "away": 0.0198,
+        "over": 0.8254,
+        "under": 0.1746
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 85.0,
+          "book": "1xBet",
+          "avg_price": 48.154,
+          "prob": 0.0198,
+          "edge": 0.683
+        },
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 27.0,
+          "book": "1xBet",
+          "avg_price": 18.404,
+          "prob": 0.0518,
+          "edge": 0.3986
+        },
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 1.06,
+          "book": "Betfair",
+          "avg_price": 1.027,
+          "prob": 0.9284,
+          "edge": -0.0159
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 5.4,
+          "book": "Nordic Bet",
+          "avg_price": 5.39,
+          "prob": 0.1746,
+          "edge": -0.0572
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.14,
+          "book": "Betsson",
+          "avg_price": 1.14,
+          "prob": 0.8254,
+          "edge": -0.059
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    },
+    {
+      "id": "227b2860f45200bd1ffd98bf92f1b785",
+      "league_name": "Ліга конференцій",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "home": "Ajax",
+      "away": "Getafe",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 1.5,
+            "book": "Betfair",
+            "avg": 1.445,
+            "n": 15
+          },
+          "draw": {
+            "best": 5.1,
+            "book": "Betfair",
+            "avg": 4.645,
+            "n": 15
+          },
+          "away": {
+            "best": 7.5,
+            "book": "Unibet (NL)",
+            "avg": 6.459,
+            "n": 15
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.55,
+            "book": "Betsson",
+            "avg": 1.537,
+            "n": 3
+          },
+          "under": {
+            "best": 2.4,
+            "book": "Betsson",
+            "avg": 2.387,
+            "n": 3
+          }
+        }
+      },
+      "news": [
+        {
+          "title": "Getafe’s bad boys have lost their bite – and José Bordalás is losing patience",
+          "summary": "Club’s once-distinctive identity is unravelling and the man who made them Spain’s great footballing disruptors is struggling to recognise his own team “That’s football, papá. ” One day, the line José Bordalás kept repeating to his players in training slipped out in public and suddenly it was everywhere: a catchphrase they couldn’t escape then, and nobody else could now. Wherever Getafe’s coach wen",
+          "link": "https://www.theguardian.com/football/2026/dec/14/jose-bordalas-getafe-crisis-relegation-la-liga",
+          "published": "2026-12-14T17:09:41+00:00",
+          "source": "Football | The Guardian"
+        }
+      ],
+      "model_probs": {},
+      "market_probs": {
+        "home": 0.6515,
+        "draw": 0.2027,
+        "away": 0.1458,
+        "over": 0.6083,
+        "under": 0.3917
+      },
+      "base_probs": {
+        "home": 0.6515,
+        "draw": 0.2027,
+        "away": 0.1458,
+        "over": 0.6083,
+        "under": 0.3917
+      },
+      "final_probs": {
+        "home": 0.6515,
+        "draw": 0.2027,
+        "away": 0.1458,
+        "over": 0.6083,
+        "under": 0.3917
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 7.5,
+          "book": "Unibet (NL)",
+          "avg_price": 6.459,
+          "prob": 0.1458,
+          "edge": 0.0935
+        },
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 5.1,
+          "book": "Betfair",
+          "avg_price": 4.645,
+          "prob": 0.2027,
+          "edge": 0.0338
+        },
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 1.5,
+          "book": "Betfair",
+          "avg_price": 1.445,
+          "prob": 0.6515,
+          "edge": -0.0228
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.55,
+          "book": "Betsson",
+          "avg_price": 1.537,
+          "prob": 0.6083,
+          "edge": -0.0571
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 2.4,
+          "book": "Betsson",
+          "avg_price": 2.387,
+          "prob": 0.3917,
+          "edge": -0.0599
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    },
+    {
+      "id": "6dc9acb91f2df51f94f63a8ddc2a6b3f",
+      "league_name": "Ліга конференцій",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "home": "Atalanta BC",
+      "away": "Mjällby AIF",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 1.22,
+            "book": "Betfair",
+            "avg": 1.183,
+            "n": 15
+          },
+          "draw": {
+            "best": 8.0,
+            "book": "Unibet (NL)",
+            "avg": 7.163,
+            "n": 15
+          },
+          "away": {
+            "best": 18.0,
+            "book": "Unibet (NL)",
+            "avg": 13.319,
+            "n": 15
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.33,
+            "book": "Betsson",
+            "avg": 1.325,
+            "n": 2
+          },
+          "under": {
+            "best": 3.23,
+            "book": "Betsson",
+            "avg": 3.215,
+            "n": 2
+          }
+        }
+      },
+      "news": [],
+      "model_probs": {},
+      "market_probs": {
+        "home": 0.7975,
+        "draw": 0.1317,
+        "away": 0.0708,
+        "over": 0.7081,
+        "under": 0.2919
+      },
+      "base_probs": {
+        "home": 0.7975,
+        "draw": 0.1317,
+        "away": 0.0708,
+        "over": 0.7081,
+        "under": 0.2919
+      },
+      "final_probs": {
+        "home": 0.7975,
+        "draw": 0.1317,
+        "away": 0.0708,
+        "over": 0.7081,
+        "under": 0.2919
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 18.0,
+          "book": "Unibet (NL)",
+          "avg_price": 13.319,
+          "prob": 0.0708,
+          "edge": 0.2744
+        },
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 8.0,
+          "book": "Unibet (NL)",
+          "avg_price": 7.163,
+          "prob": 0.1317,
+          "edge": 0.0536
+        },
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 1.22,
+          "book": "Betfair",
+          "avg_price": 1.183,
+          "prob": 0.7975,
+          "edge": -0.0271
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 3.23,
+          "book": "Betsson",
+          "avg_price": 3.215,
+          "prob": 0.2919,
+          "edge": -0.0572
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.33,
+          "book": "Betsson",
+          "avg_price": 1.325,
+          "prob": 0.7081,
+          "edge": -0.0582
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    },
+    {
+      "id": "51e2451bc77c91fa96dad326642e22a9",
+      "league_name": "Ліга конференцій",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "home": "Panathinaikos FC",
+      "away": "Brighton and Hove Albion",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 4.6,
+            "book": "Unibet (NL)",
+            "avg": 4.117,
+            "n": 15
+          },
+          "draw": {
+            "best": 3.9,
+            "book": "Matchbook",
+            "avg": 3.649,
+            "n": 15
+          },
+          "away": {
+            "best": 1.89,
+            "book": "1xBet",
+            "avg": 1.827,
+            "n": 15
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.84,
+            "book": "1xBet",
+            "avg": 1.789,
+            "n": 9
+          },
+          "under": {
+            "best": 2.06,
+            "book": "Matchbook",
+            "avg": 1.993,
+            "n": 9
+          }
+        }
+      },
+      "news": [
+        {
+          "title": "The revamped Women’s Players’ Cup is about to enter the knockout stage – have the changes worked?",
+          "summary": "The last round of the league phase is being played on Wednesday after changes to the format with no teams playing in Europe involved and a Swiss-style table On Wednesday evening the inaugural league phase of the Subway Players’ Cup comes to an end with seven teams hoping to join the already qualified Manchester United in the quarter-finals. Brighton, Everton, Liverpool, London City Lionesses, Tott",
+          "link": "https://www.theguardian.com/football/2026/dec/15/womens-players-cup-knockout-stage-have-the-changes-worked",
+          "published": "2026-12-15T11:51:54+00:00",
+          "source": "Football | The Guardian"
+        },
+        {
+          "title": "Le Tissier scores at both ends as Man Utd held by Brighton",
+          "summary": "Manchester United captain Maya le Tissier scores at both ends of the pitch as her side miss the chance to go third in the Women's Super League in a draw with Brighton & Hove Albion.",
+          "link": "https://www.bbc.co.uk/sport/football/videos/ckd6180qp3lwo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-13T18:04:34+00:00",
+          "source": "BBC Sport"
+        }
+      ],
+      "model_probs": {},
+      "market_probs": {
+        "home": 0.2282,
+        "draw": 0.2575,
+        "away": 0.5143,
+        "over": 0.527,
+        "under": 0.473
+      },
+      "base_probs": {
+        "home": 0.2282,
+        "draw": 0.2575,
+        "away": 0.5143,
+        "over": 0.527,
+        "under": 0.473
+      },
+      "final_probs": {
+        "home": 0.2282,
+        "draw": 0.2575,
+        "away": 0.5143,
+        "over": 0.527,
+        "under": 0.473
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 4.6,
+          "book": "Unibet (NL)",
+          "avg_price": 4.117,
+          "prob": 0.2282,
+          "edge": 0.0497
+        },
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 3.9,
+          "book": "Matchbook",
+          "avg_price": 3.649,
+          "prob": 0.2575,
+          "edge": 0.0043
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 2.06,
+          "book": "Matchbook",
+          "avg_price": 1.993,
+          "prob": 0.473,
+          "edge": -0.0256
+        },
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 1.89,
+          "book": "1xBet",
+          "avg_price": 1.827,
+          "prob": 0.5143,
+          "edge": -0.028
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.84,
+          "book": "1xBet",
+          "avg_price": 1.789,
+          "prob": 0.527,
+          "edge": -0.0303
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    },
+    {
+      "id": "250ed6ff49707e9c39e57916d695d6e7",
+      "league_name": "Ліга конференцій",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "home": "Universitatea Craiova",
+      "away": "FC Copenhagen",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 2.5,
+            "book": "Betfair",
+            "avg": 2.417,
+            "n": 15
+          },
+          "draw": {
+            "best": 3.55,
+            "book": "Betfair",
+            "avg": 3.344,
+            "n": 15
+          },
+          "away": {
+            "best": 3.05,
+            "book": "Betfair",
+            "avg": 2.858,
+            "n": 15
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.96,
+            "book": "1xBet",
+            "avg": 1.928,
+            "n": 10
+          },
+          "under": {
+            "best": 1.93,
+            "book": "Matchbook",
+            "avg": 1.859,
+            "n": 10
+          }
+        }
+      },
+      "news": [],
+      "model_probs": {},
+      "market_probs": {
+        "home": 0.3893,
+        "draw": 0.2814,
+        "away": 0.3293,
+        "over": 0.4909,
+        "under": 0.5091
+      },
+      "base_probs": {
+        "home": 0.3893,
+        "draw": 0.2814,
+        "away": 0.3293,
+        "over": 0.4909,
+        "under": 0.5091
+      },
+      "final_probs": {
+        "home": 0.3893,
+        "draw": 0.2814,
+        "away": 0.3293,
+        "over": 0.4909,
+        "under": 0.5091
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 3.05,
+          "book": "Betfair",
+          "avg_price": 2.858,
+          "prob": 0.3293,
+          "edge": 0.0044
+        },
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 3.55,
+          "book": "Betfair",
+          "avg_price": 3.344,
+          "prob": 0.2814,
+          "edge": -0.001
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 1.93,
+          "book": "Matchbook",
+          "avg_price": 1.859,
+          "prob": 0.5091,
+          "edge": -0.0174
+        },
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 2.5,
+          "book": "Betfair",
+          "avg_price": 2.417,
+          "prob": 0.3893,
+          "edge": -0.0268
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.96,
+          "book": "1xBet",
+          "avg_price": 1.928,
+          "prob": 0.4909,
+          "edge": -0.0378
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    },
+    {
+      "id": "a0238702c5db76bd4be4524c5416f7e3",
+      "league_name": "Ліга конференцій",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "home": "FK Jablonec",
+      "away": "FC Iberia 1999",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 1.46,
+            "book": "1xBet",
+            "avg": 1.411,
+            "n": 15
+          },
+          "draw": {
+            "best": 5.0,
+            "book": "Betfair",
+            "avg": 4.613,
+            "n": 15
+          },
+          "away": {
+            "best": 8.2,
+            "book": "Nordic Bet",
+            "avg": 7.083,
+            "n": 15
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.68,
+            "book": "1xBet",
+            "avg": 1.632,
+            "n": 6
+          },
+          "under": {
+            "best": 2.26,
+            "book": "1xBet",
+            "avg": 2.207,
+            "n": 6
+          }
+        }
+      },
+      "news": [],
+      "model_probs": {},
+      "market_probs": {
+        "home": 0.6644,
+        "draw": 0.2032,
+        "away": 0.1324,
+        "over": 0.5749,
+        "under": 0.4251
+      },
+      "base_probs": {
+        "home": 0.6644,
+        "draw": 0.2032,
+        "away": 0.1324,
+        "over": 0.5749,
+        "under": 0.4251
+      },
+      "final_probs": {
+        "home": 0.6644,
+        "draw": 0.2032,
+        "away": 0.1324,
+        "over": 0.5749,
+        "under": 0.4251
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 8.2,
+          "book": "Nordic Bet",
+          "avg_price": 7.083,
+          "prob": 0.1324,
+          "edge": 0.0857
+        },
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 5.0,
+          "book": "Betfair",
+          "avg_price": 4.613,
+          "prob": 0.2032,
+          "edge": 0.016
+        },
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 1.46,
+          "book": "1xBet",
+          "avg_price": 1.411,
+          "prob": 0.6644,
+          "edge": -0.03
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.68,
+          "book": "1xBet",
+          "avg_price": 1.632,
+          "prob": 0.5749,
+          "edge": -0.0342
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 2.26,
+          "book": "1xBet",
+          "avg_price": 2.207,
+          "prob": 0.4251,
+          "edge": -0.0393
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    },
+    {
+      "id": "769ad7f91029eea484eeac72017fe866",
+      "league_name": "Ліга конференцій",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "home": "FC Twente Enschede",
+      "away": "FC Kairat",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 1.21,
+            "book": "Betfair",
+            "avg": 1.176,
+            "n": 15
+          },
+          "draw": {
+            "best": 8.2,
+            "book": "1xBet",
+            "avg": 7.363,
+            "n": 15
+          },
+          "away": {
+            "best": 15.5,
+            "book": "Betfair",
+            "avg": 13.207,
+            "n": 15
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.32,
+            "book": "Nordic Bet",
+            "avg": 1.32,
+            "n": 2
+          },
+          "under": {
+            "best": 3.26,
+            "book": "Betsson",
+            "avg": 3.255,
+            "n": 2
+          }
+        }
+      },
+      "news": [],
+      "model_probs": {},
+      "market_probs": {
+        "home": 0.8008,
+        "draw": 0.1279,
+        "away": 0.0713,
+        "over": 0.7115,
+        "under": 0.2885
+      },
+      "base_probs": {
+        "home": 0.8008,
+        "draw": 0.1279,
+        "away": 0.0713,
+        "over": 0.7115,
+        "under": 0.2885
+      },
+      "final_probs": {
+        "home": 0.8008,
+        "draw": 0.1279,
+        "away": 0.0713,
+        "over": 0.7115,
+        "under": 0.2885
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 15.5,
+          "book": "Betfair",
+          "avg_price": 13.207,
+          "prob": 0.0713,
+          "edge": 0.1052
+        },
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 8.2,
+          "book": "1xBet",
+          "avg_price": 7.363,
+          "prob": 0.1279,
+          "edge": 0.0488
+        },
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 1.21,
+          "book": "Betfair",
+          "avg_price": 1.176,
+          "prob": 0.8008,
+          "edge": -0.031
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 3.26,
+          "book": "Betsson",
+          "avg_price": 3.255,
+          "prob": 0.2885,
+          "edge": -0.0595
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.32,
+          "book": "Nordic Bet",
+          "avg_price": 1.32,
+          "prob": 0.7115,
+          "edge": -0.0608
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    },
+    {
+      "id": "3c1656f648edd2a10ed8707c55655af2",
+      "league_name": "Ліга конференцій",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "home": "FC Lugano",
+      "away": "Sint Truiden",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 2.2,
+            "book": "Betfair",
+            "avg": 2.111,
+            "n": 15
+          },
+          "draw": {
+            "best": 4.0,
+            "book": "Betfair",
+            "avg": 3.705,
+            "n": 15
+          },
+          "away": {
+            "best": 3.25,
+            "book": "Unibet (NL)",
+            "avg": 3.113,
+            "n": 15
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.56,
+            "book": "LeoVegas (SE)",
+            "avg": 1.518,
+            "n": 4
+          },
+          "under": {
+            "best": 2.54,
+            "book": "Betsson",
+            "avg": 2.44,
+            "n": 4
+          }
+        }
+      },
+      "news": [],
+      "model_probs": {},
+      "market_probs": {
+        "home": 0.4449,
+        "draw": 0.2535,
+        "away": 0.3017,
+        "over": 0.6165,
+        "under": 0.3835
+      },
+      "base_probs": {
+        "home": 0.4449,
+        "draw": 0.2535,
+        "away": 0.3017,
+        "over": 0.6165,
+        "under": 0.3835
+      },
+      "final_probs": {
+        "home": 0.4449,
+        "draw": 0.2535,
+        "away": 0.3017,
+        "over": 0.6165,
+        "under": 0.3835
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 4.0,
+          "book": "Betfair",
+          "avg_price": 3.705,
+          "prob": 0.2535,
+          "edge": 0.014
+        },
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 3.25,
+          "book": "Unibet (NL)",
+          "avg_price": 3.113,
+          "prob": 0.3017,
+          "edge": -0.0195
+        },
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 2.2,
+          "book": "Betfair",
+          "avg_price": 2.111,
+          "prob": 0.4449,
+          "edge": -0.0212
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 2.54,
+          "book": "Betsson",
+          "avg_price": 2.44,
+          "prob": 0.3835,
+          "edge": -0.0259
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.56,
+          "book": "LeoVegas (SE)",
+          "avg_price": 1.518,
+          "prob": 0.6165,
+          "edge": -0.0383
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    },
+    {
+      "id": "9ad4edc5fa3c819130b3664c02160aff",
+      "league_name": "Ліга конференцій",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "home": "FC Midtjylland",
+      "away": "Hajduk Split",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 1.63,
+            "book": "Betfair",
+            "avg": 1.564,
+            "n": 15
+          },
+          "draw": {
+            "best": 4.5,
+            "book": "Matchbook",
+            "avg": 4.207,
+            "n": 15
+          },
+          "away": {
+            "best": 5.75,
+            "book": "Unibet (NL)",
+            "avg": 5.313,
+            "n": 15
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.7,
+            "book": "Matchbook",
+            "avg": 1.641,
+            "n": 7
+          },
+          "under": {
+            "best": 2.28,
+            "book": "Nordic Bet",
+            "avg": 2.221,
+            "n": 7
+          }
+        }
+      },
+      "news": [],
+      "model_probs": {},
+      "market_probs": {
+        "home": 0.6002,
+        "draw": 0.2231,
+        "away": 0.1767,
+        "over": 0.5751,
+        "under": 0.4249
+      },
+      "base_probs": {
+        "home": 0.6002,
+        "draw": 0.2231,
+        "away": 0.1767,
+        "over": 0.5751,
+        "under": 0.4249
+      },
+      "final_probs": {
+        "home": 0.6002,
+        "draw": 0.2231,
+        "away": 0.1767,
+        "over": 0.5751,
+        "under": 0.4249
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 5.75,
+          "book": "Unibet (NL)",
+          "avg_price": 5.313,
+          "prob": 0.1767,
+          "edge": 0.016
+        },
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 4.5,
+          "book": "Matchbook",
+          "avg_price": 4.207,
+          "prob": 0.2231,
+          "edge": 0.0039
+        },
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 1.63,
+          "book": "Betfair",
+          "avg_price": 1.564,
+          "prob": 0.6002,
+          "edge": -0.0217
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.7,
+          "book": "Matchbook",
+          "avg_price": 1.641,
+          "prob": 0.5751,
+          "edge": -0.0223
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 2.28,
+          "book": "Nordic Bet",
+          "avg_price": 2.221,
+          "prob": 0.4249,
+          "edge": -0.0312
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    },
+    {
+      "id": "10fd5c497504ede7ee05ca45e9a5beef",
+      "league_name": "Ліга конференцій",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "home": "FC Nordsjaelland",
+      "away": "KuPS Kuopio",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 1.16,
+            "book": "Betfair",
+            "avg": 1.122,
+            "n": 15
+          },
+          "draw": {
+            "best": 10.3,
+            "book": "1xBet",
+            "avg": 8.841,
+            "n": 15
+          },
+          "away": {
+            "best": 23.0,
+            "book": "1xBet",
+            "avg": 18.111,
+            "n": 15
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.3,
+            "book": "Betsson",
+            "avg": 1.295,
+            "n": 2
+          },
+          "under": {
+            "best": 3.4,
+            "book": "Betsson",
+            "avg": 3.375,
+            "n": 2
+          }
+        }
+      },
+      "news": [],
+      "model_probs": {},
+      "market_probs": {
+        "home": 0.8411,
+        "draw": 0.1067,
+        "away": 0.0521,
+        "over": 0.7227,
+        "under": 0.2773
+      },
+      "base_probs": {
+        "home": 0.8411,
+        "draw": 0.1067,
+        "away": 0.0521,
+        "over": 0.7227,
+        "under": 0.2773
+      },
+      "final_probs": {
+        "home": 0.8411,
+        "draw": 0.1067,
+        "away": 0.0521,
+        "over": 0.7227,
+        "under": 0.2773
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 23.0,
+          "book": "1xBet",
+          "avg_price": 18.111,
+          "prob": 0.0521,
+          "edge": 0.1983
+        },
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 10.3,
+          "book": "1xBet",
+          "avg_price": 8.841,
+          "prob": 0.1067,
+          "edge": 0.099
+        },
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 1.16,
+          "book": "Betfair",
+          "avg_price": 1.122,
+          "prob": 0.8411,
+          "edge": -0.0243
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 3.4,
+          "book": "Betsson",
+          "avg_price": 3.375,
+          "prob": 0.2773,
+          "edge": -0.0572
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.3,
+          "book": "Betsson",
+          "avg_price": 1.295,
+          "prob": 0.7227,
+          "edge": -0.0605
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    },
+    {
+      "id": "e5a9bc88e18d49fd74c1336bb8f9ba01",
+      "league_name": "Ліга конференцій",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "home": "PFC CSKA Sofia",
+      "away": "FC Thun",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 1.73,
+            "book": "1xBet",
+            "avg": 1.674,
+            "n": 15
+          },
+          "draw": {
+            "best": 4.3,
+            "book": "Betfair",
+            "avg": 3.988,
+            "n": 15
+          },
+          "away": {
+            "best": 5.0,
+            "book": "Unibet (NL)",
+            "avg": 4.622,
+            "n": 15
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.62,
+            "book": "1xBet",
+            "avg": 1.563,
+            "n": 6
+          },
+          "under": {
+            "best": 2.4,
+            "book": "Betsson",
+            "avg": 2.337,
+            "n": 6
+          }
+        }
+      },
+      "news": [],
+      "model_probs": {},
+      "market_probs": {
+        "home": 0.5612,
+        "draw": 0.2356,
+        "away": 0.2033,
+        "over": 0.5992,
+        "under": 0.4008
+      },
+      "base_probs": {
+        "home": 0.5612,
+        "draw": 0.2356,
+        "away": 0.2033,
+        "over": 0.5992,
+        "under": 0.4008
+      },
+      "final_probs": {
+        "home": 0.5612,
+        "draw": 0.2356,
+        "away": 0.2033,
+        "over": 0.5992,
+        "under": 0.4008
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 5.0,
+          "book": "Unibet (NL)",
+          "avg_price": 4.622,
+          "prob": 0.2033,
+          "edge": 0.0165
+        },
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 4.3,
+          "book": "Betfair",
+          "avg_price": 3.988,
+          "prob": 0.2356,
+          "edge": 0.0131
+        },
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 1.73,
+          "book": "1xBet",
+          "avg_price": 1.674,
+          "prob": 0.5612,
+          "edge": -0.0291
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.62,
+          "book": "1xBet",
+          "avg_price": 1.563,
+          "prob": 0.5992,
+          "edge": -0.0293
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 2.4,
+          "book": "Betsson",
+          "avg_price": 2.337,
+          "prob": 0.4008,
+          "edge": -0.0381
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    },
+    {
+      "id": "c4529f036d46ff186e78e6caad4e0852",
+      "league_name": "Ліга конференцій",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "home": "FK Borac Banja Luka",
+      "away": "Riga FC",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 2.05,
+            "book": "Unibet (NL)",
+            "avg": 1.971,
+            "n": 15
+          },
+          "draw": {
+            "best": 4.0,
+            "book": "Betfair",
+            "avg": 3.673,
+            "n": 15
+          },
+          "away": {
+            "best": 3.7,
+            "book": "Matchbook",
+            "avg": 3.518,
+            "n": 15
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.71,
+            "book": "LeoVegas (SE)",
+            "avg": 1.642,
+            "n": 6
+          },
+          "under": {
+            "best": 2.32,
+            "book": "1xBet",
+            "avg": 2.198,
+            "n": 6
+          }
+        }
+      },
+      "news": [],
+      "model_probs": {},
+      "market_probs": {
+        "home": 0.4769,
+        "draw": 0.2559,
+        "away": 0.2672,
+        "over": 0.5724,
+        "under": 0.4276
+      },
+      "base_probs": {
+        "home": 0.4769,
+        "draw": 0.2559,
+        "away": 0.2672,
+        "over": 0.5724,
+        "under": 0.4276
+      },
+      "final_probs": {
+        "home": 0.4769,
+        "draw": 0.2559,
+        "away": 0.2672,
+        "over": 0.5724,
+        "under": 0.4276
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 4.0,
+          "book": "Betfair",
+          "avg_price": 3.673,
+          "prob": 0.2559,
+          "edge": 0.0236
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 2.32,
+          "book": "1xBet",
+          "avg_price": 2.198,
+          "prob": 0.4276,
+          "edge": -0.008
+        },
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 3.7,
+          "book": "Matchbook",
+          "avg_price": 3.518,
+          "prob": 0.2672,
+          "edge": -0.0114
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.71,
+          "book": "LeoVegas (SE)",
+          "avg_price": 1.642,
+          "prob": 0.5724,
+          "edge": -0.0212
+        },
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 2.05,
+          "book": "Unibet (NL)",
+          "avg_price": 1.971,
+          "prob": 0.4769,
+          "edge": -0.0224
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    },
+    {
+      "id": "85570e402012366d07aac06816743d91",
+      "league_name": "Ліга конференцій",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "home": "FK Kauno Žalgiris",
+      "away": "SC Freiburg",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 15.0,
+            "book": "Betfair",
+            "avg": 12.303,
+            "n": 15
+          },
+          "draw": {
+            "best": 7.0,
+            "book": "Betfair",
+            "avg": 6.237,
+            "n": 15
+          },
+          "away": {
+            "best": 1.26,
+            "book": "Unibet (NL)",
+            "avg": 1.22,
+            "n": 15
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.6,
+            "book": "LeoVegas (SE)",
+            "avg": 1.555,
+            "n": 4
+          },
+          "under": {
+            "best": 2.42,
+            "book": "Nordic Bet",
+            "avg": 2.337,
+            "n": 4
+          }
+        }
+      },
+      "news": [],
+      "model_probs": {},
+      "market_probs": {
+        "home": 0.0766,
+        "draw": 0.1511,
+        "away": 0.7723,
+        "over": 0.6005,
+        "under": 0.3995
+      },
+      "base_probs": {
+        "home": 0.0766,
+        "draw": 0.1511,
+        "away": 0.7723,
+        "over": 0.6005,
+        "under": 0.3995
+      },
+      "final_probs": {
+        "home": 0.0766,
+        "draw": 0.1511,
+        "away": 0.7723,
+        "over": 0.6005,
+        "under": 0.3995
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 15.0,
+          "book": "Betfair",
+          "avg_price": 12.303,
+          "prob": 0.0766,
+          "edge": 0.149
+        },
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 7.0,
+          "book": "Betfair",
+          "avg_price": 6.237,
+          "prob": 0.1511,
+          "edge": 0.0577
+        },
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 1.26,
+          "book": "Unibet (NL)",
+          "avg_price": 1.22,
+          "prob": 0.7723,
+          "edge": -0.0269
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 2.42,
+          "book": "Nordic Bet",
+          "avg_price": 2.337,
+          "prob": 0.3995,
+          "edge": -0.0332
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.6,
+          "book": "LeoVegas (SE)",
+          "avg_price": 1.555,
+          "prob": 0.6005,
+          "edge": -0.0392
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    },
+    {
+      "id": "1357e9782cf16f6d9cc532bd9ce260bf",
+      "league_name": "Ліга конференцій",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "home": "Gent",
+      "away": "SK Brann",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 1.73,
+            "book": "Matchbook",
+            "avg": 1.66,
+            "n": 15
+          },
+          "draw": {
+            "best": 4.5,
+            "book": "Matchbook",
+            "avg": 4.143,
+            "n": 15
+          },
+          "away": {
+            "best": 5.0,
+            "book": "Unibet (NL)",
+            "avg": 4.558,
+            "n": 15
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.55,
+            "book": "LeoVegas (SE)",
+            "avg": 1.518,
+            "n": 4
+          },
+          "under": {
+            "best": 2.48,
+            "book": "Nordic Bet",
+            "avg": 2.422,
+            "n": 4
+          }
+        }
+      },
+      "news": [],
+      "model_probs": {},
+      "market_probs": {
+        "home": 0.5666,
+        "draw": 0.227,
+        "away": 0.2064,
+        "over": 0.6147,
+        "under": 0.3853
+      },
+      "base_probs": {
+        "home": 0.5666,
+        "draw": 0.227,
+        "away": 0.2064,
+        "over": 0.6147,
+        "under": 0.3853
+      },
+      "final_probs": {
+        "home": 0.5666,
+        "draw": 0.227,
+        "away": 0.2064,
+        "over": 0.6147,
+        "under": 0.3853
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 5.0,
+          "book": "Unibet (NL)",
+          "avg_price": 4.558,
+          "prob": 0.2064,
+          "edge": 0.032
+        },
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 4.5,
+          "book": "Matchbook",
+          "avg_price": 4.143,
+          "prob": 0.227,
+          "edge": 0.0215
+        },
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 1.73,
+          "book": "Matchbook",
+          "avg_price": 1.66,
+          "prob": 0.5666,
+          "edge": -0.0198
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 2.48,
+          "book": "Nordic Bet",
+          "avg_price": 2.422,
+          "prob": 0.3853,
+          "edge": -0.0445
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.55,
+          "book": "LeoVegas (SE)",
+          "avg_price": 1.518,
+          "prob": 0.6147,
+          "edge": -0.0472
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    },
+    {
+      "id": "41479351149319309a91b42fafd352b6",
+      "league_name": "Ліга конференцій",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "home": "Pafos FC",
+      "away": "Hearts",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 2.36,
+            "book": "Matchbook",
+            "avg": 2.265,
+            "n": 15
+          },
+          "draw": {
+            "best": 3.95,
+            "book": "Betfair",
+            "avg": 3.687,
+            "n": 15
+          },
+          "away": {
+            "best": 2.99,
+            "book": "1xBet",
+            "avg": 2.824,
+            "n": 15
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.63,
+            "book": "LeoVegas (SE)",
+            "avg": 1.588,
+            "n": 6
+          },
+          "under": {
+            "best": 2.38,
+            "book": "1xBet",
+            "avg": 2.308,
+            "n": 6
+          }
+        }
+      },
+      "news": [],
+      "model_probs": {},
+      "market_probs": {
+        "home": 0.4138,
+        "draw": 0.2542,
+        "away": 0.3319,
+        "over": 0.5924,
+        "under": 0.4076
+      },
+      "base_probs": {
+        "home": 0.4138,
+        "draw": 0.2542,
+        "away": 0.3319,
+        "over": 0.5924,
+        "under": 0.4076
+      },
+      "final_probs": {
+        "home": 0.4138,
+        "draw": 0.2542,
+        "away": 0.3319,
+        "over": 0.5924,
+        "under": 0.4076
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 3.95,
+          "book": "Betfair",
+          "avg_price": 3.687,
+          "prob": 0.2542,
+          "edge": 0.0041
+        },
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 2.99,
+          "book": "1xBet",
+          "avg_price": 2.824,
+          "prob": 0.3319,
+          "edge": -0.0076
+        },
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 2.36,
+          "book": "Matchbook",
+          "avg_price": 2.265,
+          "prob": 0.4138,
+          "edge": -0.0234
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 2.38,
+          "book": "1xBet",
+          "avg_price": 2.308,
+          "prob": 0.4076,
+          "edge": -0.0299
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.63,
+          "book": "LeoVegas (SE)",
+          "avg_price": 1.588,
+          "prob": 0.5924,
+          "edge": -0.0344
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    },
+    {
+      "id": "1540d70c35405743fea662bf56aecd3b",
+      "league_name": "Ліга конференцій",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "home": "SC Braga",
+      "away": "KF Egnatia",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 1.24,
+            "book": "Unibet (NL)",
+            "avg": 1.215,
+            "n": 15
+          },
+          "draw": {
+            "best": 7.0,
+            "book": "Betfair",
+            "avg": 6.256,
+            "n": 15
+          },
+          "away": {
+            "best": 15.0,
+            "book": "1xBet",
+            "avg": 12.651,
+            "n": 15
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.47,
+            "book": "Betsson",
+            "avg": 1.465,
+            "n": 2
+          },
+          "under": {
+            "best": 2.6,
+            "book": "Betsson",
+            "avg": 2.59,
+            "n": 2
+          }
+        }
+      },
+      "news": [],
+      "model_probs": {},
+      "market_probs": {
+        "home": 0.775,
+        "draw": 0.1505,
+        "away": 0.0744,
+        "over": 0.6387,
+        "under": 0.3613
+      },
+      "base_probs": {
+        "home": 0.775,
+        "draw": 0.1505,
+        "away": 0.0744,
+        "over": 0.6387,
+        "under": 0.3613
+      },
+      "final_probs": {
+        "home": 0.775,
+        "draw": 0.1505,
+        "away": 0.0744,
+        "over": 0.6387,
+        "under": 0.3613
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 15.0,
+          "book": "1xBet",
+          "avg_price": 12.651,
+          "prob": 0.0744,
+          "edge": 0.116
+        },
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 7.0,
+          "book": "Betfair",
+          "avg_price": 6.256,
+          "prob": 0.1505,
+          "edge": 0.0535
+        },
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 1.24,
+          "book": "Unibet (NL)",
+          "avg_price": 1.215,
+          "prob": 0.775,
+          "edge": -0.039
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 2.6,
+          "book": "Betsson",
+          "avg_price": 2.59,
+          "prob": 0.3613,
+          "edge": -0.0606
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.47,
+          "book": "Betsson",
+          "avg_price": 1.465,
+          "prob": 0.6387,
+          "edge": -0.0611
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    },
+    {
+      "id": "5d6ee5c808bd63367280e97a4d7c4c5a",
+      "league_name": "Ліга конференцій",
+      "commence_time": "2026-12-17T20:00:00Z",
+      "home": "Red Star Belgrade",
+      "away": "Trabzonspor",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 2.46,
+            "book": "Matchbook",
+            "avg": 2.342,
+            "n": 15
+          },
+          "draw": {
+            "best": 3.85,
+            "book": "Betfair",
+            "avg": 3.54,
+            "n": 15
+          },
+          "away": {
+            "best": 2.97,
+            "book": "1xBet",
+            "avg": 2.814,
+            "n": 15
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.66,
+            "book": "1xBet",
+            "avg": 1.61,
+            "n": 6
+          },
+          "under": {
+            "best": 2.3,
+            "book": "1xBet",
+            "avg": 2.252,
+            "n": 6
+          }
+        }
+      },
+      "news": [
+        {
+          "title": "A star is born! Best moments from 17-year-old Self's stunning win",
+          "summary": "Watch the best moments from Archie Self's first round win in the World Darts Championship.",
+          "link": "https://www.skysports.com/watch/video/13624207/world-darts-championship-archie-selfs-best-moments-from-round-1-win",
+          "published": "2026-12-15T20:14:00+00:00",
+          "source": "SkySports | News"
+        },
+        {
+          "title": "Clayton crashes out as teenager Self makes stunning Ally Pally debut",
+          "summary": "A new star was born on the Alexandra Palace stage as 17-year-old Archie Self pulled off a 3-1 win over Cristo Reyes in the first round of the World Darts Championship - while fifth seed Jonny Clayton suffered a shock 3-2 loss to Joe Hunt.",
+          "link": "https://www.skysports.com/darts/news/12040/13624075/world-darts-championship-jonny-clayton-crashes-out-as-teenager-archie-self-makes-stunning-alexandra-palace-debut",
+          "published": "2026-12-15T12:46:00+00:00",
+          "source": "SkySports | News"
+        },
+        {
+          "title": "'A lot of confusion' - why isn't Earps starting for London City?",
+          "summary": "Mary Earps sat on the bench as London City goalkeeper Elene Lete struggled at the weekend - so why isn't the ex-England number one starting?",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cr20v920218qo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T07:16:16+00:00",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "PSG ease to victory against Paris FC in a derby that does not yet really matter",
+          "summary": "Ligue 1 needs this rivalry to blossom but, as things stand, Luis Enrique can win it without picking his star players By Get French Football News Paris Saint-Germain were outplayed by Aston Villa in the Champions League last week but Luis Enrique did not seem troubled. They were also held by Roma, scored four goals against Barcelona and Manchester City, and hit Villarreal and Slovan Bratislava for ",
+          "link": "https://www.theguardian.com/football/2026/dec/14/psg-paris-fc-derby-matter-ligue-1-luis-enrique",
+          "published": "2026-12-14T13:39:50+00:00",
+          "source": "Football | The Guardian"
+        },
+        {
+          "title": "Manchester City lawyer David Pannick confident of winning appeal as hearing begins",
+          "summary": "Appeal hearing starts, verdict expected next month Maresca not ‘wasting energy’ worrying about outcome Manchester City’s leading lawyer, David Pannick, said he was confident the club would win their appeal against the verdict that they breached Premier League financial rules as he arrived for the hearing on Monday. City were found guilty of more than 100 charges by an independent commission and th",
+          "link": "https://www.theguardian.com/football/2026/dec/14/manchester-city-lawyer-lord-pannick-confident-appeal-premier-league-verdict",
+          "published": "2026-12-14T13:11:53+00:00",
+          "source": "Football | The Guardian"
+        },
+        {
+          "title": "Charlie Nicholas: ‘I knew my days were numbered when George Graham got the Arsenal job’",
+          "summary": "The former Celtic star answers your questions about his big move to London, why he should have chosen Anfield and his relationship with George Graham You’ve spoken about Danny McGrain being almost a father figure to you coming through at Celtic. Is there a story about him supporters might not have heard? Conleth Gordon, Arizona The greatest Celtic player of my lifetime. I was a very fortunate boy.",
+          "link": "https://www.theguardian.com/football/2026/dec/14/charlie-nicholas-arsenal-celtic-aberdeen-interview",
+          "published": "2026-12-14T08:00:27+00:00",
+          "source": "Football | The Guardian"
+        }
+      ],
+      "model_probs": {},
+      "market_probs": {
+        "home": 0.401,
+        "draw": 0.2653,
+        "away": 0.3337,
+        "over": 0.5831,
+        "under": 0.4169
+      },
+      "base_probs": {
+        "home": 0.401,
+        "draw": 0.2653,
+        "away": 0.3337,
+        "over": 0.5831,
+        "under": 0.4169
+      },
+      "final_probs": {
+        "home": 0.401,
+        "draw": 0.2653,
+        "away": 0.3337,
+        "over": 0.5831,
+        "under": 0.4169
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 3.85,
+          "book": "Betfair",
+          "avg_price": 3.54,
+          "prob": 0.2653,
+          "edge": 0.0214
+        },
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 2.97,
+          "book": "1xBet",
+          "avg_price": 2.814,
+          "prob": 0.3337,
+          "edge": -0.0089
+        },
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 2.46,
+          "book": "Matchbook",
+          "avg_price": 2.342,
+          "prob": 0.401,
+          "edge": -0.0135
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.66,
+          "book": "1xBet",
+          "avg_price": 1.61,
+          "prob": 0.5831,
+          "edge": -0.0321
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 2.3,
+          "book": "1xBet",
+          "avg_price": 2.252,
+          "prob": 0.4169,
+          "edge": -0.0411
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    }
+  ]
 }
