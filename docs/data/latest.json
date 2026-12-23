@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T13:59:25.266023+00:00",
-  "duration_sec": 8.9,
+  "updated_at": "2026-12-23T13:47:56.858012+00:00",
+  "duration_sec": 9.0,
   "demo": false,
   "ai": {
     "mode": "ai",
@@ -17,7 +17,7 @@
     "max_odds": 5.0,
     "min_confidence": 5
   },
-  "news_count": 123,
+  "news_count": 122,
   "odds_credits_left": 360,
   "sources": [
     {
