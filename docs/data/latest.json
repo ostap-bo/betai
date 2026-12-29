@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T16:37:45.863456+00:00",
-  "duration_sec": 23.4,
+  "updated_at": "2026-12-29T15:01:10.440646+00:00",
+  "duration_sec": 74.0,
   "demo": false,
   "ai": {
     "mode": "ai",
@@ -17,8 +17,8 @@
     "max_odds": 5.0,
     "min_confidence": 5
   },
-  "news_count": 85,
-  "odds_credits_left": 350,
+  "news_count": 107,
+  "odds_credits_left": 348,
   "sources": [
     {
       "league": "Україна — УПЛ",
@@ -70,7 +70,7 @@
     },
     {
       "league": "Англія — Прем'єр-ліга",
-      "events": 3,
+      "events": 10,
       "source": "The Odds API",
       "note": null
     },
@@ -109,67 +109,60 @@
       "odds": {
         "h2h": {
           "home": {
-            "best": 3.0,
-            "book": "Betfair",
-            "avg": 2.873,
+            "best": 3.35,
+            "book": "Unibet (NL)",
+            "avg": 3.115,
             "n": 25
           },
           "draw": {
-            "best": 3.5,
+            "best": 3.55,
             "book": "Betfair",
-            "avg": 3.344,
+            "avg": 3.417,
             "n": 25
           },
           "away": {
-            "best": 2.59,
-            "book": "1xBet",
-            "avg": 2.463,
+            "best": 2.4,
+            "book": "Betfair",
+            "avg": 2.306,
             "n": 25
           }
         },
         "totals": {
           "line": 2.5,
           "over": {
-            "best": 1.93,
+            "best": 1.87,
             "book": "1xBet",
-            "avg": 1.818,
+            "avg": 1.782,
             "n": 17
           },
           "under": {
-            "best": 2.08,
+            "best": 2.14,
             "book": "Matchbook",
-            "avg": 1.997,
+            "avg": 2.035,
             "n": 17
           }
         }
       },
       "expected_goals": {
-        "home": 1.07,
-        "away": 1.47
+        "home": 1.04,
+        "away": 1.52
       },
       "likely_scores": [
         {
           "score": "1-1",
-          "p": 0.131
+          "p": 0.13
         },
         {
           "score": "0-1",
-          "p": 0.108
+          "p": 0.11
         },
         {
           "score": "1-2",
-          "p": 0.091
+          "p": 0.093
         }
       ],
       "form": {
         "home": [
-          {
-            "date": "2026-11-21",
-            "opponent": "Ipswich",
-            "venue": "H",
-            "score": "2-0",
-            "result": "W"
-          },
           {
             "date": "2026-11-29",
             "opponent": "Sunderland",
@@ -204,16 +197,16 @@
             "venue": "A",
             "score": "1-2",
             "result": "L"
+          },
+          {
+            "date": "2026-12-26",
+            "opponent": "Bournemouth",
+            "venue": "H",
+            "score": "1-0",
+            "result": "W"
           }
         ],
         "away": [
-          {
-            "date": "2026-11-22",
-            "opponent": "Hull",
-            "venue": "A",
-            "score": "0-2",
-            "result": "L"
-          },
           {
             "date": "2026-11-29",
             "opponent": "Newcastle",
@@ -248,6 +241,13 @@
             "venue": "H",
             "score": "4-0",
             "result": "W"
+          },
+          {
+            "date": "2026-12-26",
+            "opponent": "Fulham",
+            "venue": "A",
+            "score": "4-0",
+            "result": "W"
           }
         ]
       },
@@ -279,99 +279,92 @@
       ],
       "news": [
         {
-          "title": "Why Gomez is the Premier League's most unique player",
-          "summary": "Alvaro Arbeloa had warned his Fulham players to be wary of Brighton's diagonal passes out to Diego Gomez. \"We knew that they like to play long to the right side and try to win the second ball,\" he said afterwards. But stopping them is another thing.",
-          "link": "https://www.skysports.com/football/news/12040/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player",
-          "published": "2026-12-28T09:29:00+00:00",
-          "source": "SkySports | News"
-        },
-        {
-          "title": "Maddison rewards tenacious Spurs and extends Bournemouth’s lean run",
-          "summary": "It will not have escaped Roberto De Zerbi’s attention that the other lot in north London see nothing wrong with grinding out a forgettable 1-0 win every now and then. Sometimes, the result is all that counts and, as much as part of the remit at Tottenham is to play attractive football, supporters traumatised by some farcical displays during the past two years can forgive their team putting a disap",
-          "link": "https://www.theguardian.com/football/2026/dec/26/tottenham-bournemouth-premier-league-match-report",
-          "published": "2026-12-26T17:11:09+00:00",
-          "source": "Football | The Guardian"
+          "title": "'Hibs eye Tottenham centre-back Dorrington' - gossip",
+          "summary": "Hibernian are linked with Alfie Dorrington with the centre-back reportedly poised to leave Tottenham Hotspur, while Besiktas are said to still be interested in Nicolas Raskin while wanting to offload Vaclav Cerny.",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c8r44225gzzro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T09:12:12+00:00",
+          "source": "BBC Sport"
         }
       ],
       "model_probs": {
-        "home": 0.2679,
-        "draw": 0.2757,
-        "away": 0.4564,
-        "over": 0.4675,
-        "under": 0.5325,
-        "btts": 0.5142
+        "home": 0.2528,
+        "draw": 0.2722,
+        "away": 0.475,
+        "over": 0.4707,
+        "under": 0.5293,
+        "btts": 0.5121
       },
       "market_probs": {
-        "home": 0.3305,
-        "draw": 0.284,
-        "away": 0.3855,
-        "over": 0.5235,
-        "under": 0.4765
+        "home": 0.3065,
+        "draw": 0.2794,
+        "away": 0.4141,
+        "over": 0.5331,
+        "under": 0.4669
       },
       "base_probs": {
-        "home": 0.3055,
-        "draw": 0.2806,
-        "away": 0.4139,
-        "over": 0.5011,
-        "under": 0.4989
+        "home": 0.285,
+        "draw": 0.2765,
+        "away": 0.4384,
+        "over": 0.5082,
+        "under": 0.4918
       },
       "final_probs": {
-        "home": 0.3055,
-        "draw": 0.2806,
-        "away": 0.4139,
-        "over": 0.5011,
-        "under": 0.4989
+        "home": 0.285,
+        "draw": 0.2765,
+        "away": 0.4384,
+        "over": 0.5082,
+        "under": 0.4918
       },
       "final_candidates": [
-        {
-          "market": "h2h",
-          "side": "away",
-          "label": "П2",
-          "price": 2.59,
-          "book": "1xBet",
-          "avg_price": 2.463,
-          "prob": 0.4139,
-          "edge": 0.072
-        },
         {
           "market": "totals",
           "side": "under",
           "label": "ТМ 2.5",
-          "price": 2.08,
+          "price": 2.14,
           "book": "Matchbook",
-          "avg_price": 1.997,
-          "prob": 0.4989,
-          "edge": 0.0377
+          "avg_price": 2.035,
+          "prob": 0.4918,
+          "edge": 0.0525
+        },
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 2.4,
+          "book": "Betfair",
+          "avg_price": 2.306,
+          "prob": 0.4384,
+          "edge": 0.0522
         },
         {
           "market": "h2h",
           "side": "draw",
           "label": "Нічия",
-          "price": 3.5,
+          "price": 3.55,
           "book": "Betfair",
-          "avg_price": 3.344,
-          "prob": 0.2806,
-          "edge": -0.0179
-        },
-        {
-          "market": "totals",
-          "side": "over",
-          "label": "ТБ 2.5",
-          "price": 1.93,
-          "book": "1xBet",
-          "avg_price": 1.818,
-          "prob": 0.5011,
-          "edge": -0.0329
+          "avg_price": 3.417,
+          "prob": 0.2765,
+          "edge": -0.0184
         },
         {
           "market": "h2h",
           "side": "home",
           "label": "П1",
-          "price": 3.0,
-          "book": "Betfair",
-          "avg_price": 2.873,
-          "prob": 0.3055,
-          "edge": -0.0835
+          "price": 3.35,
+          "book": "Unibet (NL)",
+          "avg_price": 3.115,
+          "prob": 0.285,
+          "edge": -0.0453
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.87,
+          "book": "1xBet",
+          "avg_price": 1.782,
+          "prob": 0.5082,
+          "edge": -0.0497
         }
       ],
       "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
@@ -387,34 +380,34 @@
       "odds": {
         "h2h": {
           "home": {
-            "best": 4.8,
+            "best": 5.0,
             "book": "Betfair",
-            "avg": 4.378,
+            "avg": 4.533,
             "n": 25
           },
           "draw": {
-            "best": 3.7,
-            "book": "Betfair",
-            "avg": 3.53,
+            "best": 3.71,
+            "book": "1xBet",
+            "avg": 3.499,
             "n": 25
           },
           "away": {
-            "best": 1.92,
-            "book": "1xBet",
-            "avg": 1.847,
+            "best": 1.9,
+            "book": "Matchbook",
+            "avg": 1.849,
             "n": 25
           }
         },
         "totals": {
           "line": 2.5,
           "over": {
-            "best": 2.16,
+            "best": 2.17,
             "book": "Unibet (SE)",
-            "avg": 2.079,
+            "avg": 2.078,
             "n": 15
           },
           "under": {
-            "best": 1.84,
+            "best": 1.83,
             "book": "1xBet",
             "avg": 1.739,
             "n": 15
@@ -423,31 +416,24 @@
       },
       "expected_goals": {
         "home": 1.25,
-        "away": 0.96
+        "away": 0.94
       },
       "likely_scores": [
         {
           "score": "1-1",
-          "p": 0.14
+          "p": 0.139
         },
         {
           "score": "1-0",
-          "p": 0.129
+          "p": 0.132
         },
         {
           "score": "0-0",
-          "p": 0.118
+          "p": 0.12
         }
       ],
       "form": {
         "home": [
-          {
-            "date": "2026-11-22",
-            "opponent": "Brighton",
-            "venue": "H",
-            "score": "2-0",
-            "result": "W"
-          },
           {
             "date": "2026-11-29",
             "opponent": "Crystal Palace",
@@ -482,16 +468,16 @@
             "venue": "A",
             "score": "1-2",
             "result": "L"
+          },
+          {
+            "date": "2026-12-26",
+            "opponent": "Liverpool",
+            "venue": "H",
+            "score": "1-1",
+            "result": "D"
           }
         ],
         "away": [
-          {
-            "date": "2026-11-21",
-            "opponent": "Chelsea",
-            "venue": "A",
-            "score": "4-1",
-            "result": "W"
-          },
           {
             "date": "2026-11-28",
             "opponent": "Coventry",
@@ -526,6 +512,13 @@
             "venue": "H",
             "score": "3-0",
             "result": "W"
+          },
+          {
+            "date": "2026-12-26",
+            "opponent": "Aston Villa",
+            "venue": "A",
+            "score": "0-2",
+            "result": "L"
           }
         ]
       },
@@ -536,13 +529,6 @@
           "summary": "Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down on the ground long enough after being fouled to have been considered as requiring to be taken off the field to receive treatment, after Liverpool conceded an equaliser against Hull City while being forced to defend with ten men.",
           "link": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-27T00:10:58+00:00",
-          "source": "BBC Sport"
-        },
-        {
-          "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
-          "summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-26T21:16:32+00:00",
           "source": "BBC Sport"
         },
         {
@@ -565,94 +551,87 @@
           "link": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
           "published": "2026-12-26T20:00:30+00:00",
           "source": "Football | The Guardian"
-        },
-        {
-          "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
-          "summary": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-26T16:28:27+00:00",
-          "source": "BBC Sport"
         }
       ],
       "model_probs": {
-        "home": 0.4219,
-        "draw": 0.3023,
-        "away": 0.2757,
-        "over": 0.3797,
-        "under": 0.6203,
-        "btts": 0.4479
+        "home": 0.4262,
+        "draw": 0.3031,
+        "away": 0.2707,
+        "over": 0.3752,
+        "under": 0.6248,
+        "btts": 0.4432
       },
       "market_probs": {
-        "home": 0.2169,
-        "draw": 0.269,
-        "away": 0.5141,
-        "over": 0.4555,
-        "under": 0.5445
+        "home": 0.2107,
+        "draw": 0.2729,
+        "away": 0.5164,
+        "over": 0.4556,
+        "under": 0.5444
       },
       "base_probs": {
-        "home": 0.2989,
-        "draw": 0.2823,
-        "away": 0.4188,
-        "over": 0.4252,
-        "under": 0.5748
+        "home": 0.2969,
+        "draw": 0.285,
+        "away": 0.4181,
+        "over": 0.4234,
+        "under": 0.5766
       },
       "final_probs": {
-        "home": 0.2989,
-        "draw": 0.2823,
-        "away": 0.4188,
-        "over": 0.4252,
-        "under": 0.5748
+        "home": 0.2969,
+        "draw": 0.285,
+        "away": 0.4181,
+        "over": 0.4234,
+        "under": 0.5766
       },
       "final_candidates": [
         {
           "market": "h2h",
           "side": "home",
           "label": "П1",
-          "price": 4.8,
+          "price": 5.0,
           "book": "Betfair",
-          "avg_price": 4.378,
-          "prob": 0.2989,
-          "edge": 0.4347
-        },
-        {
-          "market": "totals",
-          "side": "under",
-          "label": "ТМ 2.5",
-          "price": 1.84,
-          "book": "1xBet",
-          "avg_price": 1.739,
-          "prob": 0.5748,
-          "edge": 0.0576
+          "avg_price": 4.533,
+          "prob": 0.2969,
+          "edge": 0.4845
         },
         {
           "market": "h2h",
           "side": "draw",
           "label": "Нічия",
-          "price": 3.7,
-          "book": "Betfair",
-          "avg_price": 3.53,
-          "prob": 0.2823,
-          "edge": 0.0445
+          "price": 3.71,
+          "book": "1xBet",
+          "avg_price": 3.499,
+          "prob": 0.285,
+          "edge": 0.0573
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 1.83,
+          "book": "1xBet",
+          "avg_price": 1.739,
+          "prob": 0.5766,
+          "edge": 0.0552
         },
         {
           "market": "totals",
           "side": "over",
           "label": "ТБ 2.5",
-          "price": 2.16,
+          "price": 2.17,
           "book": "Unibet (SE)",
-          "avg_price": 2.079,
-          "prob": 0.4252,
-          "edge": -0.0816
+          "avg_price": 2.078,
+          "prob": 0.4234,
+          "edge": -0.0812
         },
         {
           "market": "h2h",
           "side": "away",
           "label": "П2",
-          "price": 1.92,
-          "book": "1xBet",
-          "avg_price": 1.847,
-          "prob": 0.4188,
-          "edge": -0.1959
+          "price": 1.9,
+          "book": "Matchbook",
+          "avg_price": 1.849,
+          "prob": 0.4181,
+          "edge": -0.2056
         }
       ],
       "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
@@ -670,65 +649,58 @@
           "home": {
             "best": 5.6,
             "book": "Betfair",
-            "avg": 5.056,
+            "avg": 5.148,
             "n": 25
           },
           "draw": {
-            "best": 4.4,
-            "book": "Betfair",
-            "avg": 4.206,
+            "best": 4.46,
+            "book": "1xBet",
+            "avg": 4.246,
             "n": 25
           },
           "away": {
-            "best": 1.69,
-            "book": "1xBet",
-            "avg": 1.627,
+            "best": 1.67,
+            "book": "GTbets",
+            "avg": 1.618,
             "n": 25
           }
         },
         "totals": {
           "line": 2.5,
           "over": {
-            "best": 1.69,
+            "best": 1.65,
             "book": "1xBet",
-            "avg": 1.618,
-            "n": 13
+            "avg": 1.583,
+            "n": 11
           },
           "under": {
-            "best": 2.4,
+            "best": 2.52,
             "book": "Matchbook",
-            "avg": 2.281,
-            "n": 13
+            "avg": 2.363,
+            "n": 11
           }
         }
       },
       "expected_goals": {
-        "home": 1.14,
-        "away": 1.7
+        "home": 1.1,
+        "away": 1.77
       },
       "likely_scores": [
         {
           "score": "1-1",
-          "p": 0.12
+          "p": 0.117
         },
         {
           "score": "1-2",
-          "p": 0.096
+          "p": 0.098
         },
         {
           "score": "0-1",
-          "p": 0.092
+          "p": 0.094
         }
       ],
       "form": {
         "home": [
-          {
-            "date": "2026-11-23",
-            "opponent": "Brentford",
-            "venue": "A",
-            "score": "0-4",
-            "result": "L"
-          },
           {
             "date": "2026-11-29",
             "opponent": "Liverpool",
@@ -763,16 +735,16 @@
             "venue": "A",
             "score": "1-2",
             "result": "L"
+          },
+          {
+            "date": "2026-12-26",
+            "opponent": "Sunderland",
+            "venue": "H",
+            "score": "0-2",
+            "result": "L"
           }
         ],
         "away": [
-          {
-            "date": "2026-11-21",
-            "opponent": "Fulham",
-            "venue": "H",
-            "score": "1-1",
-            "result": "D"
-          },
           {
             "date": "2026-11-29",
             "opponent": "Arsenal",
@@ -807,6 +779,13 @@
             "venue": "H",
             "score": "2-1",
             "result": "W"
+          },
+          {
+            "date": "2026-12-26",
+            "opponent": "Newcastle",
+            "venue": "A",
+            "score": "2-1",
+            "result": "W"
           }
         ]
       },
@@ -838,32 +817,1525 @@
       ],
       "news": [
         {
-          "title": "Why does the Premier League season so far feel like a mess? | Jonathan Wilson",
-          "summary": "Compelling storylines seem in short supply at the moment as the top-flight lives in the shadow of the Manchester City case Sign up for our free newsletter here For years, the regret of nostalgists has been that the Premier League is not as balanced as it used to be. Why couldn’t we have, as we used to, a league in which anybody could beat anybody? The last month has shown what that looks like and,",
-          "link": "https://www.theguardian.com/football/2026/dec/28/why-does-the-premier-league-season-feel-like-a-mess",
-          "published": "2026-12-28T15:32:15+00:00",
+          "title": "Stop criticizing Man United players, Pogba asks club legends",
+          "summary": "Paul Pogba has said that Manchester United legends are harming current players with their high-profile criticism.",
+          "link": "https://www.espn.com/soccer/story/_/id/50908816/paul-pogba-man-united-legends-patrice-evra",
+          "published": "2026-12-29T14:17:49+00:00",
+          "source": "www.espn.com - SOCCER"
+        },
+        {
+          "title": "Rashford's first Man United goal in over two years helps team out of drop zone",
+          "summary": "Marcus Rashford scored a goal for Manchester United for the first time in more than two years and helped the team move up to 14 points and out of the drop zone.",
+          "link": "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest",
+          "published": "2026-12-29T14:17:49+00:00",
+          "source": "www.espn.com - SOCCER"
+        },
+        {
+          "title": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
+          "summary": "Manchester United’s manager says there are ‘a lot of things to improve’, and his Liverpool counterpart is planning finishing lessons Continue reading...",
+          "link": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+          "published": "2026-12-29T14:00:55+00:00",
           "source": "Football | The Guardian"
         },
         {
-          "title": "Rashford raising United from the depths would be a fine redemption arc",
-          "summary": "Forward is back in favour under Mauricio Pochettino and he could be key to escaping a relegation battle The run was that of a striker and the finish matched as Marcus Rashford latched on to a Amad Diallo pass before beating Everton’s Jordan Pickford. It was a move of quality and an indication of a striker in form but it was more than two years ago. And that, until Sunday , was the last time Rashfo",
-          "link": "https://www.theguardian.com/football/2026/dec/28/marcus-rashford-manchester-united-redemption-arc",
-          "published": "2026-12-28T12:00:20+00:00",
-          "source": "Football | The Guardian"
+          "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+          "summary": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T11:39:58+00:00",
+          "source": "BBC Sport"
         },
         {
-          "title": "Geronimo! Is Rulli good enough to replace Donnarumma for Man City?",
-          "summary": "In the summer, Geronimo Rulli received a phone call from Manchester City that presented him with a major career decision: remain at Marseille as their first-choice goalkeeper or move to the Etihad Stadium to become Gianluigi Donnarumma&#8217;s deputy.",
-          "link": "https://www.skysports.com/football/news/12040/13627816/geronimo-rulli-who-is-the-manchester-city-goalkeeper-set-to-replace-gianluigi-donnarumma-in-enzo-marescas-side",
-          "published": "2026-12-28T08:00:00+00:00",
+          "title": "Everton latest: LaLiga striker added to shortlist for January",
+          "summary": "",
+          "link": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "published": "2026-12-29T10:23:00+00:00",
           "source": "SkySports | News"
         },
         {
-          "title": "How Rashford gave Man Utd something different in number nine role",
-          "summary": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
-          "link": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-27T23:21:05+00:00",
+          "title": "Transfer rumors, news: Man United unlikely to sign striker Mateta",
+          "summary": "Jean-Philippe Mateta is not expected to be on Manchester United's shortlist of strikers in January. Transfer Talk has the latest.",
+          "link": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
+          "published": "2026-12-29T09:57:21+00:00",
+          "source": "www.espn.com - SOCCER"
+        },
+        {
+          "title": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
+          "summary": "Having initially defended his goalkeeper, Manchester City manager cannot allow his error-strewn run to continue Gianluigi Donnarumma’s dose of the goalkeeping yips throws up a series of questions. First, just who is Gerónimo Rulli, the backup Manchester City keeper in line to replace the Italian? Anyone asking may recognise a familiar face, even if they have not caught his appearances in the Carab",
+          "link": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
+          "published": "2026-12-29T08:00:43+00:00",
+          "source": "Football | The Guardian"
+        },
+        {
+          "title": "Football Daily",
+          "summary": "David Moyes is getting booed by Everton fans, but should the complaints go elsewhere?",
+          "link": "https://www.bbc.co.uk/sounds/play/p0pwgdry?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-28T21:55:00+00:00",
           "source": "BBC Sport"
+        }
+      ],
+      "model_probs": {
+        "home": 0.2299,
+        "draw": 0.2477,
+        "away": 0.5224,
+        "over": 0.5464,
+        "under": 0.4536,
+        "btts": 0.5601
+      },
+      "market_probs": {
+        "home": 0.1854,
+        "draw": 0.2248,
+        "away": 0.5898,
+        "over": 0.5988,
+        "under": 0.4012
+      },
+      "base_probs": {
+        "home": 0.2032,
+        "draw": 0.2339,
+        "away": 0.5629,
+        "over": 0.5779,
+        "under": 0.4221
+      },
+      "final_probs": {
+        "home": 0.2032,
+        "draw": 0.2339,
+        "away": 0.5629,
+        "over": 0.5779,
+        "under": 0.4221
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 5.6,
+          "book": "Betfair",
+          "avg_price": 5.148,
+          "prob": 0.2032,
+          "edge": 0.1379
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 2.52,
+          "book": "Matchbook",
+          "avg_price": 2.363,
+          "prob": 0.4221,
+          "edge": 0.0637
+        },
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 4.46,
+          "book": "1xBet",
+          "avg_price": 4.246,
+          "prob": 0.2339,
+          "edge": 0.0432
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.65,
+          "book": "1xBet",
+          "avg_price": 1.583,
+          "prob": 0.5779,
+          "edge": -0.0465
+        },
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 1.67,
+          "book": "GTbets",
+          "avg_price": 1.618,
+          "prob": 0.5629,
+          "edge": -0.06
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    },
+    {
+      "id": "dd26c58d8d16d61459d2f466db206ed5",
+      "league_name": "Англія — Прем'єр-ліга",
+      "commence_time": "2026-12-30T19:30:00Z",
+      "home": "Fulham",
+      "away": "Arsenal",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 7.6,
+            "book": "Betfair",
+            "avg": 6.576,
+            "n": 25
+          },
+          "draw": {
+            "best": 4.62,
+            "book": "1xBet",
+            "avg": 4.429,
+            "n": 25
+          },
+          "away": {
+            "best": 1.52,
+            "book": "1xBet",
+            "avg": 1.484,
+            "n": 25
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.85,
+            "book": "Matchbook",
+            "avg": 1.744,
+            "n": 16
+          },
+          "under": {
+            "best": 2.21,
+            "book": "1xBet",
+            "avg": 2.077,
+            "n": 16
+          }
+        }
+      },
+      "expected_goals": {
+        "home": 0.82,
+        "away": 1.67
+      },
+      "likely_scores": [
+        {
+          "score": "0-1",
+          "p": 0.132
+        },
+        {
+          "score": "1-1",
+          "p": 0.12
+        },
+        {
+          "score": "0-2",
+          "p": 0.116
+        }
+      ],
+      "form": {
+        "home": [
+          {
+            "date": "2026-11-29",
+            "opponent": "Bournemouth",
+            "venue": "H",
+            "score": "1-2",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-03",
+            "opponent": "Tottenham",
+            "venue": "A",
+            "score": "1-1",
+            "result": "D"
+          },
+          {
+            "date": "2026-12-06",
+            "opponent": "Everton",
+            "venue": "A",
+            "score": "2-2",
+            "result": "D"
+          },
+          {
+            "date": "2026-12-12",
+            "opponent": "Brentford",
+            "venue": "H",
+            "score": "0-2",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-19",
+            "opponent": "Leeds",
+            "venue": "A",
+            "score": "0-3",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-26",
+            "opponent": "Brighton",
+            "venue": "H",
+            "score": "0-4",
+            "result": "L"
+          }
+        ],
+        "away": [
+          {
+            "date": "2026-11-29",
+            "opponent": "Man City",
+            "venue": "H",
+            "score": "2-2",
+            "result": "D"
+          },
+          {
+            "date": "2026-12-02",
+            "opponent": "Brentford",
+            "venue": "A",
+            "score": "1-1",
+            "result": "D"
+          },
+          {
+            "date": "2026-12-06",
+            "opponent": "Tottenham",
+            "venue": "A",
+            "score": "1-1",
+            "result": "D"
+          },
+          {
+            "date": "2026-12-13",
+            "opponent": "Bournemouth",
+            "venue": "H",
+            "score": "4-1",
+            "result": "W"
+          },
+          {
+            "date": "2026-12-20",
+            "opponent": "Man United",
+            "venue": "H",
+            "score": "3-2",
+            "result": "W"
+          },
+          {
+            "date": "2026-12-27",
+            "opponent": "Crystal Palace",
+            "venue": "A",
+            "score": "1-1",
+            "result": "D"
+          }
+        ]
+      },
+      "h2h": [
+        {
+          "date": "2024-12-08",
+          "home": "Fulham",
+          "away": "Arsenal",
+          "score": "1-1"
+        },
+        {
+          "date": "2025-04-01",
+          "home": "Arsenal",
+          "away": "Fulham",
+          "score": "2-1"
+        },
+        {
+          "date": "2025-10-18",
+          "home": "Fulham",
+          "away": "Arsenal",
+          "score": "0-1"
+        },
+        {
+          "date": "2026-05-02",
+          "home": "Arsenal",
+          "away": "Fulham",
+          "score": "3-0"
+        }
+      ],
+      "news": [
+        {
+          "title": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
+          "summary": "Crystal Palace boss Thomas Frank said the Premier League needs to have more cameras for VAR use after Arsenal striker Kai Havertz's controversial goal was allowed to stand in Sunday's 1-1 draw at Selhurst Park.",
+          "link": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage",
+          "published": "2026-12-29T14:17:50+00:00",
+          "source": "www.espn.com - SOCCER"
+        },
+        {
+          "title": "Striker or No. 10: Where should Arsenal boss Cushing play Russo?",
+          "summary": "Rather than spearheading Arsenal's attack, Russo has often been used in an attacking midfield No.10 role instead. But is that a good idea?",
+          "link": "https://www.espn.com/soccer/story/_/id/50901691/arsenal-women-alessia-russo-nick-cushing",
+          "published": "2026-12-29T11:17:36+00:00",
+          "source": "www.espn.com - SOCCER"
+        },
+        {
+          "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+          "summary": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T06:53:11+00:00",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
+          "summary": "Arbeloa winless in nine as relegation threat grows Pereira kept up Wolves and Forest in previous roles Fulham have identified Vítor Pereira as a potential replacement for Álvaro Arbeloa, who is under intense ­pressure after his side’s slide into relegation trouble. Arbeloa is clinging on to his job after nine league games without a win and,&nbsp;although the ­Spaniard is expected to take charge of",
+          "link": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+          "published": "2026-12-28T23:18:38+00:00",
+          "source": "Football | The Guardian"
+        },
+        {
+          "title": "Arsenal's boring attack making for forgettable Premier League title bid",
+          "summary": "Thierry Henry is still the face of Arsenal in the Premier League rather than any of Mikel Arteta's squad of title winners.",
+          "link": "https://www.espn.com/soccer/story/_/id/50899323/arsenal-premier-league-crystal-palace-title-bid",
+          "published": "2026-12-28T22:54:20+00:00",
+          "source": "www.espn.com - SOCCER"
+        },
+        {
+          "title": "A point for Palace as Arsenal plod on, Rashford’s rocket lifts United | Football Weekly – video",
+          "summary": "Max Rushden is joined by Barney Ronay , Jacob Steinberg , and Lars Sivertsen for a Premier League roundup Continue reading...",
+          "link": "https://www.theguardian.com/football/video/2026/dec/28/a-point-for-palace-as-arsenal-plod-on-rashfords-rocket-lifts-united-football-weekly-video",
+          "published": "2026-12-28T13:25:00+00:00",
+          "source": "Football | The Guardian"
+        },
+        {
+          "title": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
+          "summary": "‘What was good enough is not good enough this year’ Gunners dropped points at struggling Palace on Sunday David Raya says Arsenal’s Premier League title triumph from last season counts for nothing on the mission to win it again and feels his team must adapt to an ever-evolving, more difficult competition. The goalkeeper was fuming to concede an 80th-minute equaliser at Crystal Palace on Sunday as ",
+          "link": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+          "published": "2026-12-28T13:00:20+00:00",
+          "source": "Football | The Guardian"
+        },
+        {
+          "title": "Fulham latest: I am right man to turn things around, insists Arbeloa",
+          "summary": "",
+          "link": "https://www.skysports.com/football/live-blog/12040/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "published": "2026-12-28T12:00:00+00:00",
+          "source": "SkySports | News"
+        }
+      ],
+      "model_probs": {
+        "home": 0.1747,
+        "draw": 0.2549,
+        "away": 0.5705,
+        "over": 0.4542,
+        "under": 0.5458,
+        "btts": 0.4608
+      },
+      "market_probs": {
+        "home": 0.1446,
+        "draw": 0.2147,
+        "away": 0.6407,
+        "over": 0.5436,
+        "under": 0.4564
+      },
+      "base_probs": {
+        "home": 0.1566,
+        "draw": 0.2308,
+        "away": 0.6126,
+        "over": 0.5078,
+        "under": 0.4922
+      },
+      "final_probs": {
+        "home": 0.1566,
+        "draw": 0.2308,
+        "away": 0.6126,
+        "over": 0.5078,
+        "under": 0.4922
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 7.6,
+          "book": "Betfair",
+          "avg_price": 6.576,
+          "prob": 0.1566,
+          "edge": 0.1902
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 2.21,
+          "book": "1xBet",
+          "avg_price": 2.077,
+          "prob": 0.4922,
+          "edge": 0.0878
+        },
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 4.62,
+          "book": "1xBet",
+          "avg_price": 4.429,
+          "prob": 0.2308,
+          "edge": 0.0663
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.85,
+          "book": "Matchbook",
+          "avg_price": 1.744,
+          "prob": 0.5078,
+          "edge": -0.0606
+        },
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 1.52,
+          "book": "1xBet",
+          "avg_price": 1.484,
+          "prob": 0.6126,
+          "edge": -0.0688
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    },
+    {
+      "id": "614e16c3fea8e90c03ccb61f5f66eea7",
+      "league_name": "Англія — Прем'єр-ліга",
+      "commence_time": "2026-12-30T19:30:00Z",
+      "home": "Crystal Palace",
+      "away": "Bournemouth",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 3.85,
+            "book": "Betfair",
+            "avg": 3.524,
+            "n": 25
+          },
+          "draw": {
+            "best": 3.9,
+            "book": "Unibet (SE)",
+            "avg": 3.732,
+            "n": 25
+          },
+          "away": {
+            "best": 2.1,
+            "book": "1xBet",
+            "avg": 1.994,
+            "n": 25
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.73,
+            "book": "1xBet",
+            "avg": 1.637,
+            "n": 12
+          },
+          "under": {
+            "best": 2.28,
+            "book": "1xBet",
+            "avg": 2.205,
+            "n": 12
+          }
+        }
+      },
+      "expected_goals": {
+        "home": 1.39,
+        "away": 1.64
+      },
+      "likely_scores": [
+        {
+          "score": "1-1",
+          "p": 0.117
+        },
+        {
+          "score": "1-2",
+          "p": 0.09
+        },
+        {
+          "score": "2-1",
+          "p": 0.077
+        }
+      ],
+      "form": {
+        "home": [
+          {
+            "date": "2026-11-29",
+            "opponent": "Hull",
+            "venue": "H",
+            "score": "2-3",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-02",
+            "opponent": "Chelsea",
+            "venue": "A",
+            "score": "1-2",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-05",
+            "opponent": "Aston Villa",
+            "venue": "A",
+            "score": "3-3",
+            "result": "D"
+          },
+          {
+            "date": "2026-12-13",
+            "opponent": "Man United",
+            "venue": "H",
+            "score": "2-1",
+            "result": "W"
+          },
+          {
+            "date": "2026-12-20",
+            "opponent": "Sunderland",
+            "venue": "A",
+            "score": "2-2",
+            "result": "D"
+          },
+          {
+            "date": "2026-12-27",
+            "opponent": "Arsenal",
+            "venue": "H",
+            "score": "1-1",
+            "result": "D"
+          }
+        ],
+        "away": [
+          {
+            "date": "2026-11-29",
+            "opponent": "Fulham",
+            "venue": "A",
+            "score": "2-1",
+            "result": "W"
+          },
+          {
+            "date": "2026-12-02",
+            "opponent": "Brighton",
+            "venue": "H",
+            "score": "0-0",
+            "result": "D"
+          },
+          {
+            "date": "2026-12-05",
+            "opponent": "Hull",
+            "venue": "H",
+            "score": "0-2",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-13",
+            "opponent": "Arsenal",
+            "venue": "A",
+            "score": "1-4",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-19",
+            "opponent": "Coventry",
+            "venue": "H",
+            "score": "1-1",
+            "result": "D"
+          },
+          {
+            "date": "2026-12-26",
+            "opponent": "Tottenham",
+            "venue": "A",
+            "score": "0-1",
+            "result": "L"
+          }
+        ]
+      },
+      "h2h": [
+        {
+          "date": "2024-12-26",
+          "home": "Bournemouth",
+          "away": "Crystal Palace",
+          "score": "0-0"
+        },
+        {
+          "date": "2025-04-19",
+          "home": "Crystal Palace",
+          "away": "Bournemouth",
+          "score": "0-0"
+        },
+        {
+          "date": "2025-10-18",
+          "home": "Crystal Palace",
+          "away": "Bournemouth",
+          "score": "3-3"
+        },
+        {
+          "date": "2026-05-03",
+          "home": "Bournemouth",
+          "away": "Crystal Palace",
+          "score": "3-0"
+        }
+      ],
+      "news": [
+        {
+          "title": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
+          "summary": "Crystal Palace boss Thomas Frank said the Premier League needs to have more cameras for VAR use after Arsenal striker Kai Havertz's controversial goal was allowed to stand in Sunday's 1-1 draw at Selhurst Park.",
+          "link": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage",
+          "published": "2026-12-29T14:17:50+00:00",
+          "source": "www.espn.com - SOCCER"
+        },
+        {
+          "title": "Bournemouth latest: Rose calls for 'energy' ahead of Palace",
+          "summary": "",
+          "link": "https://www.skysports.com/football/live-blog/12040/13279286/bournemouth-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+          "published": "2026-12-29T09:10:00+00:00",
+          "source": "SkySports | News"
+        },
+        {
+          "title": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
+          "summary": "‘What was good enough is not good enough this year’ Gunners dropped points at struggling Palace on Sunday David Raya says Arsenal’s Premier League title triumph from last season counts for nothing on the mission to win it again and feels his team must adapt to an ever-evolving, more difficult competition. The goalkeeper was fuming to concede an 80th-minute equaliser at Crystal Palace on Sunday as ",
+          "link": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+          "published": "2026-12-28T13:00:20+00:00",
+          "source": "Football | The Guardian"
+        },
+        {
+          "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+          "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T23:01:46+00:00",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Should Arsenal's goal have been ruled out for handball?",
+          "summary": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kai Havertz's goal for Arsenal at Crystal Palace.",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T23:01:18+00:00",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Arsenal goal was handball - Frank",
+          "summary": "Crystal Palace head coach Thomas Frank says it was \"clear\" Arsenal's goal came after a handball and is pleased after side fought back to claim a draw at Selhurst Park.",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T21:50:12+00:00",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Arteta unhappy with 'messy' Arsenal performance",
+          "summary": "Arsenal head coach Mikel Arteta says he is unhappy with the \"messy\" performance of his side as they drew 1-1 with Crystal Palace at Selhurst Park.",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T21:50:09+00:00",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Disasi header earns Palace deserved draw against Arsenal",
+          "summary": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
+          "link": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T21:32:28+00:00",
+          "source": "BBC Sport"
+        }
+      ],
+      "model_probs": {
+        "home": 0.3205,
+        "draw": 0.2528,
+        "away": 0.4267,
+        "over": 0.584,
+        "under": 0.416,
+        "btts": 0.6124
+      },
+      "market_probs": {
+        "home": 0.2694,
+        "draw": 0.2544,
+        "away": 0.4762,
+        "over": 0.5739,
+        "under": 0.4261
+      },
+      "base_probs": {
+        "home": 0.2899,
+        "draw": 0.2538,
+        "away": 0.4564,
+        "over": 0.5779,
+        "under": 0.4221
+      },
+      "final_probs": {
+        "home": 0.2899,
+        "draw": 0.2538,
+        "away": 0.4564,
+        "over": 0.5779,
+        "under": 0.4221
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 3.85,
+          "book": "Betfair",
+          "avg_price": 3.524,
+          "prob": 0.2899,
+          "edge": 0.1161
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.73,
+          "book": "1xBet",
+          "avg_price": 1.637,
+          "prob": 0.5779,
+          "edge": -0.0002
+        },
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 3.9,
+          "book": "Unibet (SE)",
+          "avg_price": 3.732,
+          "prob": 0.2538,
+          "edge": -0.0102
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 2.28,
+          "book": "1xBet",
+          "avg_price": 2.205,
+          "prob": 0.4221,
+          "edge": -0.0376
+        },
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 2.1,
+          "book": "1xBet",
+          "avg_price": 1.994,
+          "prob": 0.4564,
+          "edge": -0.0416
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    },
+    {
+      "id": "59173e89b34c91bdb63264dfe7bc8d44",
+      "league_name": "Англія — Прем'єр-ліга",
+      "commence_time": "2026-12-30T19:30:00Z",
+      "home": "Coventry City",
+      "away": "Brentford",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 4.62,
+            "book": "1xBet",
+            "avg": 4.258,
+            "n": 25
+          },
+          "draw": {
+            "best": 4.3,
+            "book": "Betfair",
+            "avg": 4.06,
+            "n": 25
+          },
+          "away": {
+            "best": 1.83,
+            "book": "GTbets",
+            "avg": 1.753,
+            "n": 25
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.66,
+            "book": "1xBet",
+            "avg": 1.58,
+            "n": 12
+          },
+          "under": {
+            "best": 2.42,
+            "book": "1xBet",
+            "avg": 2.326,
+            "n": 12
+          }
+        }
+      },
+      "expected_goals": {
+        "home": 1.16,
+        "away": 2.16
+      },
+      "likely_scores": [
+        {
+          "score": "1-2",
+          "p": 0.098
+        },
+        {
+          "score": "1-1",
+          "p": 0.096
+        },
+        {
+          "score": "0-2",
+          "p": 0.084
+        }
+      ],
+      "form": {
+        "home": [
+          {
+            "date": "2026-11-28",
+            "opponent": "Leeds",
+            "venue": "A",
+            "score": "0-3",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-01",
+            "opponent": "Ipswich",
+            "venue": "H",
+            "score": "2-0",
+            "result": "W"
+          },
+          {
+            "date": "2026-12-05",
+            "opponent": "Man United",
+            "venue": "A",
+            "score": "1-3",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-13",
+            "opponent": "Aston Villa",
+            "venue": "H",
+            "score": "0-6",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-19",
+            "opponent": "Bournemouth",
+            "venue": "A",
+            "score": "1-1",
+            "result": "D"
+          },
+          {
+            "date": "2026-12-27",
+            "opponent": "Chelsea",
+            "venue": "H",
+            "score": "1-3",
+            "result": "L"
+          }
+        ],
+        "away": [
+          {
+            "date": "2026-11-28",
+            "opponent": "Man United",
+            "venue": "A",
+            "score": "4-0",
+            "result": "W"
+          },
+          {
+            "date": "2026-12-02",
+            "opponent": "Arsenal",
+            "venue": "H",
+            "score": "1-1",
+            "result": "D"
+          },
+          {
+            "date": "2026-12-05",
+            "opponent": "Man City",
+            "venue": "H",
+            "score": "1-1",
+            "result": "D"
+          },
+          {
+            "date": "2026-12-12",
+            "opponent": "Fulham",
+            "venue": "A",
+            "score": "2-0",
+            "result": "W"
+          },
+          {
+            "date": "2026-12-19",
+            "opponent": "Newcastle",
+            "venue": "H",
+            "score": "1-4",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-26",
+            "opponent": "Ipswich",
+            "venue": "A",
+            "score": "0-0",
+            "result": "D"
+          }
+        ]
+      },
+      "h2h": [],
+      "news": [
+        {
+          "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+          "summary": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T21:32:14+00:00",
+          "source": "BBC Sport"
+        }
+      ],
+      "model_probs": {
+        "home": 0.1911,
+        "draw": 0.213,
+        "away": 0.5959,
+        "over": 0.6444,
+        "under": 0.3556,
+        "btts": 0.6127
+      },
+      "market_probs": {
+        "home": 0.2233,
+        "draw": 0.2342,
+        "away": 0.5425,
+        "over": 0.5955,
+        "under": 0.4045
+      },
+      "base_probs": {
+        "home": 0.2104,
+        "draw": 0.2257,
+        "away": 0.5638,
+        "over": 0.615,
+        "under": 0.385
+      },
+      "final_probs": {
+        "home": 0.2104,
+        "draw": 0.2257,
+        "away": 0.5638,
+        "over": 0.615,
+        "under": 0.385
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 1.83,
+          "book": "GTbets",
+          "avg_price": 1.753,
+          "prob": 0.5638,
+          "edge": 0.0318
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.66,
+          "book": "1xBet",
+          "avg_price": 1.58,
+          "prob": 0.615,
+          "edge": 0.0209
+        },
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 4.62,
+          "book": "1xBet",
+          "avg_price": 4.258,
+          "prob": 0.2104,
+          "edge": -0.028
+        },
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 4.3,
+          "book": "Betfair",
+          "avg_price": 4.06,
+          "prob": 0.2257,
+          "edge": -0.0295
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 2.42,
+          "book": "1xBet",
+          "avg_price": 2.326,
+          "prob": 0.385,
+          "edge": -0.0683
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    },
+    {
+      "id": "f75d58e41afc77de7f5e1fbf892a579d",
+      "league_name": "Англія — Прем'єр-ліга",
+      "commence_time": "2026-12-30T19:30:00Z",
+      "home": "Manchester United",
+      "away": "Sunderland",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 1.62,
+            "book": "Betfair",
+            "avg": 1.566,
+            "n": 25
+          },
+          "draw": {
+            "best": 4.6,
+            "book": "Betfair",
+            "avg": 4.351,
+            "n": 25
+          },
+          "away": {
+            "best": 5.9,
+            "book": "Betfair",
+            "avg": 5.357,
+            "n": 25
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.76,
+            "book": "Matchbook",
+            "avg": 1.646,
+            "n": 15
+          },
+          "under": {
+            "best": 2.36,
+            "book": "1xBet",
+            "avg": 2.225,
+            "n": 15
+          }
+        }
+      },
+      "expected_goals": {
+        "home": 1.68,
+        "away": 1.19
+      },
+      "likely_scores": [
+        {
+          "score": "1-1",
+          "p": 0.12
+        },
+        {
+          "score": "2-1",
+          "p": 0.095
+        },
+        {
+          "score": "1-0",
+          "p": 0.089
+        }
+      ],
+      "form": {
+        "home": [
+          {
+            "date": "2026-11-28",
+            "opponent": "Brentford",
+            "venue": "H",
+            "score": "0-4",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-02",
+            "opponent": "Newcastle",
+            "venue": "A",
+            "score": "1-2",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-05",
+            "opponent": "Coventry",
+            "venue": "H",
+            "score": "3-1",
+            "result": "W"
+          },
+          {
+            "date": "2026-12-13",
+            "opponent": "Crystal Palace",
+            "venue": "A",
+            "score": "1-2",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-20",
+            "opponent": "Arsenal",
+            "venue": "A",
+            "score": "2-3",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-27",
+            "opponent": "Nott'm Forest",
+            "venue": "H",
+            "score": "2-0",
+            "result": "W"
+          }
+        ],
+        "away": [
+          {
+            "date": "2026-11-29",
+            "opponent": "Tottenham",
+            "venue": "H",
+            "score": "0-2",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-02",
+            "opponent": "Liverpool",
+            "venue": "A",
+            "score": "1-2",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-06",
+            "opponent": "Newcastle",
+            "venue": "A",
+            "score": "1-0",
+            "result": "W"
+          },
+          {
+            "date": "2026-12-13",
+            "opponent": "Nott'm Forest",
+            "venue": "H",
+            "score": "2-2",
+            "result": "D"
+          },
+          {
+            "date": "2026-12-20",
+            "opponent": "Crystal Palace",
+            "venue": "H",
+            "score": "2-2",
+            "result": "D"
+          },
+          {
+            "date": "2026-12-26",
+            "opponent": "Everton",
+            "venue": "A",
+            "score": "2-0",
+            "result": "W"
+          }
+        ]
+      },
+      "h2h": [
+        {
+          "date": "2025-10-04",
+          "home": "Man United",
+          "away": "Sunderland",
+          "score": "2-0"
+        },
+        {
+          "date": "2026-05-09",
+          "home": "Sunderland",
+          "away": "Man United",
+          "score": "0-0"
+        }
+      ],
+      "news": [
+        {
+          "title": "Stop criticizing Man United players, Pogba asks club legends",
+          "summary": "Paul Pogba has said that Manchester United legends are harming current players with their high-profile criticism.",
+          "link": "https://www.espn.com/soccer/story/_/id/50908816/paul-pogba-man-united-legends-patrice-evra",
+          "published": "2026-12-29T14:17:49+00:00",
+          "source": "www.espn.com - SOCCER"
+        },
+        {
+          "title": "Rashford's first Man United goal in over two years helps team out of drop zone",
+          "summary": "Marcus Rashford scored a goal for Manchester United for the first time in more than two years and helped the team move up to 14 points and out of the drop zone.",
+          "link": "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest",
+          "published": "2026-12-29T14:17:49+00:00",
+          "source": "www.espn.com - SOCCER"
+        },
+        {
+          "title": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
+          "summary": "Manchester United’s manager says there are ‘a lot of things to improve’, and his Liverpool counterpart is planning finishing lessons Continue reading...",
+          "link": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+          "published": "2026-12-29T14:00:55+00:00",
+          "source": "Football | The Guardian"
+        },
+        {
+          "title": "Man United's January transfers: What do they need, and which players will leave?",
+          "summary": "Man United need to address a lot of issues in January's transfer window and with limited funds. Which signings are Pochettino & Co. targeting, and which players are set to move on?",
+          "link": "https://www.espn.com/soccer/story/_/id/50901619/man-united-january-transfers-signings-exits",
+          "published": "2026-12-29T13:40:28+00:00",
+          "source": "www.espn.com - SOCCER"
+        },
+        {
+          "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+          "summary": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T11:39:58+00:00",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Transfer rumors, news: Man United unlikely to sign striker Mateta",
+          "summary": "Jean-Philippe Mateta is not expected to be on Manchester United's shortlist of strikers in January. Transfer Talk has the latest.",
+          "link": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
+          "published": "2026-12-29T09:57:21+00:00",
+          "source": "www.espn.com - SOCCER"
+        },
+        {
+          "title": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
+          "summary": "Having initially defended his goalkeeper, Manchester City manager cannot allow his error-strewn run to continue Gianluigi Donnarumma’s dose of the goalkeeping yips throws up a series of questions. First, just who is Gerónimo Rulli, the backup Manchester City keeper in line to replace the Italian? Anyone asking may recognise a familiar face, even if they have not caught his appearances in the Carab",
+          "link": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
+          "published": "2026-12-29T08:00:43+00:00",
+          "source": "Football | The Guardian"
+        },
+        {
+          "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+          "summary": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-28T20:08:37+00:00",
+          "source": "BBC Sport"
+        }
+      ],
+      "model_probs": {
+        "home": 0.4828,
+        "draw": 0.2545,
+        "away": 0.2628,
+        "over": 0.5469,
+        "under": 0.4531,
+        "btts": 0.5724
+      },
+      "market_probs": {
+        "home": 0.6052,
+        "draw": 0.2178,
+        "away": 0.1769,
+        "over": 0.5748,
+        "under": 0.4252
+      },
+      "base_probs": {
+        "home": 0.5562,
+        "draw": 0.2325,
+        "away": 0.2113,
+        "over": 0.5636,
+        "under": 0.4364
+      },
+      "final_probs": {
+        "home": 0.5562,
+        "draw": 0.2325,
+        "away": 0.2113,
+        "over": 0.5636,
+        "under": 0.4364
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 5.9,
+          "book": "Betfair",
+          "avg_price": 5.357,
+          "prob": 0.2113,
+          "edge": 0.2467
+        },
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 4.6,
+          "book": "Betfair",
+          "avg_price": 4.351,
+          "prob": 0.2325,
+          "edge": 0.0695
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 2.36,
+          "book": "1xBet",
+          "avg_price": 2.225,
+          "prob": 0.4364,
+          "edge": 0.0299
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.76,
+          "book": "Matchbook",
+          "avg_price": 1.646,
+          "prob": 0.5636,
+          "edge": -0.0081
+        },
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 1.62,
+          "book": "Betfair",
+          "avg_price": 1.566,
+          "prob": 0.5562,
+          "edge": -0.099
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    },
+    {
+      "id": "7173e037440dfe4d2677523af25d7a9c",
+      "league_name": "Англія — Прем'єр-ліга",
+      "commence_time": "2026-12-30T19:30:00Z",
+      "home": "Newcastle United",
+      "away": "Nottingham Forest",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 2.17,
+            "book": "1xBet",
+            "avg": 2.108,
+            "n": 25
+          },
+          "draw": {
+            "best": 3.7,
+            "book": "Betfair",
+            "avg": 3.526,
+            "n": 25
+          },
+          "away": {
+            "best": 3.65,
+            "book": "Betfair",
+            "avg": 3.385,
+            "n": 25
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.9,
+            "book": "Matchbook",
+            "avg": 1.815,
+            "n": 17
+          },
+          "under": {
+            "best": 2.08,
+            "book": "Matchbook",
+            "avg": 1.983,
+            "n": 17
+          }
+        }
+      },
+      "expected_goals": {
+        "home": 1.61,
+        "away": 1.17
+      },
+      "likely_scores": [
+        {
+          "score": "1-1",
+          "p": 0.124
+        },
+        {
+          "score": "2-1",
+          "p": 0.094
+        },
+        {
+          "score": "1-0",
+          "p": 0.093
+        }
+      ],
+      "form": {
+        "home": [
+          {
+            "date": "2026-11-29",
+            "opponent": "Brighton",
+            "venue": "A",
+            "score": "1-0",
+            "result": "W"
+          },
+          {
+            "date": "2026-12-02",
+            "opponent": "Man United",
+            "venue": "H",
+            "score": "2-1",
+            "result": "W"
+          },
+          {
+            "date": "2026-12-06",
+            "opponent": "Sunderland",
+            "venue": "H",
+            "score": "0-1",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-12",
+            "opponent": "Ipswich",
+            "venue": "A",
+            "score": "3-0",
+            "result": "W"
+          },
+          {
+            "date": "2026-12-19",
+            "opponent": "Brentford",
+            "venue": "A",
+            "score": "4-1",
+            "result": "W"
+          },
+          {
+            "date": "2026-12-26",
+            "opponent": "Man City",
+            "venue": "H",
+            "score": "1-2",
+            "result": "L"
+          }
+        ],
+        "away": [
+          {
+            "date": "2026-11-27",
+            "opponent": "Chelsea",
+            "venue": "H",
+            "score": "3-2",
+            "result": "W"
+          },
+          {
+            "date": "2026-12-02",
+            "opponent": "Hull",
+            "venue": "A",
+            "score": "1-1",
+            "result": "D"
+          },
+          {
+            "date": "2026-12-05",
+            "opponent": "Brighton",
+            "venue": "H",
+            "score": "0-0",
+            "result": "D"
+          },
+          {
+            "date": "2026-12-13",
+            "opponent": "Sunderland",
+            "venue": "A",
+            "score": "2-2",
+            "result": "D"
+          },
+          {
+            "date": "2026-12-20",
+            "opponent": "Everton",
+            "venue": "H",
+            "score": "2-1",
+            "result": "W"
+          },
+          {
+            "date": "2026-12-27",
+            "opponent": "Man United",
+            "venue": "A",
+            "score": "0-2",
+            "result": "L"
+          }
+        ]
+      },
+      "h2h": [
+        {
+          "date": "2024-11-10",
+          "home": "Nott'm Forest",
+          "away": "Newcastle",
+          "score": "1-3"
+        },
+        {
+          "date": "2025-02-23",
+          "home": "Newcastle",
+          "away": "Nott'm Forest",
+          "score": "4-3"
+        },
+        {
+          "date": "2025-10-05",
+          "home": "Newcastle",
+          "away": "Nott'm Forest",
+          "score": "2-0"
+        },
+        {
+          "date": "2026-05-10",
+          "home": "Nott'm Forest",
+          "away": "Newcastle",
+          "score": "1-1"
+        }
+      ],
+      "news": [
+        {
+          "title": "Relegation fears remain, but Man United's big win bodes well for survival",
+          "summary": "Manchester United have spent the last few weeks demonstrating why they could get relegated. Against Nottingham Forest, they showed the talent and character they still possess.",
+          "link": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation",
+          "published": "2026-12-28T13:04:39+00:00",
+          "source": "www.espn.com - SOCCER"
         },
         {
           "title": "Rashford scores stunner as Man Utd beat Forest",
@@ -880,99 +2352,748 @@
           "source": "BBC Sport"
         },
         {
-          "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
-          "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-27T21:30:23+00:00",
+          "title": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
+          "summary": "Fernandes and Rashford among those to show they are up for relegation battle in win against Nottingham Forest When the pitchside announcer declares Old&nbsp;Trafford as “the Theatre of Dreams” there are many raised eyebrows considering the football Manchester United supporters have been subjected to in recent times. Amid a background of protest against the club’s owners, it is often difficult to s",
+          "link": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
+          "published": "2026-12-27T19:37:18+00:00",
+          "source": "Football | The Guardian"
+        },
+        {
+          "title": "Pochettino 'so happy' with win over Forest",
+          "summary": "Manchester United head coach Mauricio Pochettino says he is \"so happy\" after his side take \"one step forward\" following a 2-0 win over Nottingham Forest at Old Trafford.",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T19:14:52+00:00",
           "source": "BBC Sport"
         },
         {
-          "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-          "summary": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-27T21:11:37+00:00",
+          "title": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
+          "summary": "Nottingham Forest head coach Oliver Glasner admits his side's set was \"not good enough\" during their 2-0 defeat against Manchester United at Old Trafford.",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T19:13:56+00:00",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Donnarumma needs to be taken out of Man City team - Rooney",
+          "summary": "Match of the Day pundits Wayne Rooney and Glenn Murray believe Gianluigi Donnarumma should be dropped after another \"terrible\" mistake cost Manchester City a goal in their 2-1 win over Newcastle United in the Premier League.",
+          "link": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T00:10:52+00:00",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "'You have to think to change something' - Maresca on Donnarumma error",
+          "summary": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in the Premier League.",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26T23:02:03+00:00",
           "source": "BBC Sport"
         }
       ],
       "model_probs": {
-        "home": 0.2492,
-        "draw": 0.2533,
-        "away": 0.4975,
-        "over": 0.5412,
-        "under": 0.4588,
-        "btts": 0.5638
+        "home": 0.4685,
+        "draw": 0.2609,
+        "away": 0.2707,
+        "over": 0.5262,
+        "under": 0.4738,
+        "btts": 0.5593
       },
       "market_probs": {
-        "home": 0.1883,
-        "draw": 0.2264,
-        "away": 0.5853,
-        "over": 0.585,
-        "under": 0.415
+        "home": 0.4503,
+        "draw": 0.2692,
+        "away": 0.2804,
+        "over": 0.5221,
+        "under": 0.4779
       },
       "base_probs": {
-        "home": 0.2127,
-        "draw": 0.2372,
-        "away": 0.5502,
-        "over": 0.5675,
-        "under": 0.4325
+        "home": 0.4576,
+        "draw": 0.2659,
+        "away": 0.2765,
+        "over": 0.5238,
+        "under": 0.4762
       },
       "final_probs": {
-        "home": 0.2127,
-        "draw": 0.2372,
-        "away": 0.5502,
-        "over": 0.5675,
-        "under": 0.4325
+        "home": 0.4576,
+        "draw": 0.2659,
+        "away": 0.2765,
+        "over": 0.5238,
+        "under": 0.4762
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 3.65,
+          "book": "Betfair",
+          "avg_price": 3.385,
+          "prob": 0.2765,
+          "edge": 0.0092
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.9,
+          "book": "Matchbook",
+          "avg_price": 1.815,
+          "prob": 0.5238,
+          "edge": -0.0048
+        },
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 2.17,
+          "book": "1xBet",
+          "avg_price": 2.108,
+          "prob": 0.4576,
+          "edge": -0.007
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 2.08,
+          "book": "Matchbook",
+          "avg_price": 1.983,
+          "prob": 0.4762,
+          "edge": -0.0095
+        },
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 3.7,
+          "book": "Betfair",
+          "avg_price": 3.526,
+          "prob": 0.2659,
+          "edge": -0.0162
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    },
+    {
+      "id": "3a22512dccf13c475e6592e80fc898e3",
+      "league_name": "Англія — Прем'єр-ліга",
+      "commence_time": "2026-12-30T20:15:00Z",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 2.68,
+            "book": "Betfair",
+            "avg": 2.553,
+            "n": 25
+          },
+          "draw": {
+            "best": 4.06,
+            "book": "1xBet",
+            "avg": 3.844,
+            "n": 25
+          },
+          "away": {
+            "best": 2.64,
+            "book": "Betfair",
+            "avg": 2.487,
+            "n": 25
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.45,
+            "book": "Betsson",
+            "avg": 1.445,
+            "n": 2
+          },
+          "under": {
+            "best": 2.8,
+            "book": "Betsson",
+            "avg": 2.79,
+            "n": 2
+          }
+        }
+      },
+      "expected_goals": {
+        "home": 1.64,
+        "away": 1.47
+      },
+      "likely_scores": [
+        {
+          "score": "1-1",
+          "p": 0.114
+        },
+        {
+          "score": "2-1",
+          "p": 0.088
+        },
+        {
+          "score": "1-2",
+          "p": 0.079
+        }
+      ],
+      "form": {
+        "home": [
+          {
+            "date": "2026-11-28",
+            "opponent": "Ipswich",
+            "venue": "A",
+            "score": "2-2",
+            "result": "D"
+          },
+          {
+            "date": "2026-12-02",
+            "opponent": "Everton",
+            "venue": "H",
+            "score": "2-1",
+            "result": "W"
+          },
+          {
+            "date": "2026-12-05",
+            "opponent": "Crystal Palace",
+            "venue": "H",
+            "score": "3-3",
+            "result": "D"
+          },
+          {
+            "date": "2026-12-13",
+            "opponent": "Coventry",
+            "venue": "A",
+            "score": "6-0",
+            "result": "W"
+          },
+          {
+            "date": "2026-12-21",
+            "opponent": "Chelsea",
+            "venue": "A",
+            "score": "2-0",
+            "result": "W"
+          },
+          {
+            "date": "2026-12-26",
+            "opponent": "Leeds",
+            "venue": "H",
+            "score": "2-0",
+            "result": "W"
+          }
+        ],
+        "away": [
+          {
+            "date": "2026-11-29",
+            "opponent": "Everton",
+            "venue": "A",
+            "score": "1-1",
+            "result": "D"
+          },
+          {
+            "date": "2026-12-02",
+            "opponent": "Sunderland",
+            "venue": "H",
+            "score": "2-1",
+            "result": "W"
+          },
+          {
+            "date": "2026-12-05",
+            "opponent": "Chelsea",
+            "venue": "A",
+            "score": "0-3",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-12",
+            "opponent": "Leeds",
+            "venue": "H",
+            "score": "0-0",
+            "result": "D"
+          },
+          {
+            "date": "2026-12-19",
+            "opponent": "Tottenham",
+            "venue": "H",
+            "score": "2-1",
+            "result": "W"
+          },
+          {
+            "date": "2026-12-26",
+            "opponent": "Hull",
+            "venue": "A",
+            "score": "1-1",
+            "result": "D"
+          }
+        ]
+      },
+      "h2h": [
+        {
+          "date": "2024-11-09",
+          "home": "Liverpool",
+          "away": "Aston Villa",
+          "score": "2-0"
+        },
+        {
+          "date": "2025-02-19",
+          "home": "Aston Villa",
+          "away": "Liverpool",
+          "score": "2-2"
+        },
+        {
+          "date": "2025-11-01",
+          "home": "Liverpool",
+          "away": "Aston Villa",
+          "score": "2-0"
+        },
+        {
+          "date": "2026-05-15",
+          "home": "Aston Villa",
+          "away": "Liverpool",
+          "score": "4-2"
+        }
+      ],
+      "news": [
+        {
+          "title": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
+          "summary": "Manchester United’s manager says there are ‘a lot of things to improve’, and his Liverpool counterpart is planning finishing lessons Continue reading...",
+          "link": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+          "published": "2026-12-29T14:00:55+00:00",
+          "source": "Football | The Guardian"
+        },
+        {
+          "title": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
+          "summary": "Defender acknowledges his comments were ‘a mistake’ ‘I need to say sorry to the fans, sorry to the club’ Wesley Fofana has apologised to Chelsea’s fans for an interview in which he appeared to joke about missing a penalty against Liverpool and revealed he almost quit football before his agents pointed out how much money was left on his contract. Fofana has been booed by Chelsea supporters since th",
+          "link": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview",
+          "published": "2026-12-29T13:30:54+00:00",
+          "source": "Football | The Guardian"
+        },
+        {
+          "title": "Konate on Liverpool exit and wanting to become best in the world",
+          "summary": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T10:11:39+00:00",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+          "summary": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-28T20:08:37+00:00",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Aston Villa latest: Emery 'expects even more' from Manzambi and Jackson",
+          "summary": "",
+          "link": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "published": "2026-12-28T08:00:00+00:00",
+          "source": "SkySports | News"
+        },
+        {
+          "title": "Is the injury time out law flawed?",
+          "summary": "Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down on the ground long enough after being fouled to have been considered as requiring to be taken off the field to receive treatment, after Liverpool conceded an equaliser against Hull City while being forced to defend with ten men.",
+          "link": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T00:10:58+00:00",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "The referee 'panicked' - Iraola critical over Hull equaliser",
+          "summary": "Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defender was fouled - with Hull then equalising as the visitors were down to 10 men.",
+          "link": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26T20:22:07+00:00",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Gomez unsure why he was asked to leave pitch",
+          "summary": "Joe Gomez says he was confused as to why told to leave the pitch after play was stopped over an injury concern, which resulted in Liverpool being without him when Hull scored their equalising goal.",
+          "link": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26T20:19:36+00:00",
+          "source": "BBC Sport"
+        }
+      ],
+      "model_probs": {
+        "home": 0.413,
+        "draw": 0.25,
+        "away": 0.337,
+        "over": 0.601,
+        "under": 0.399,
+        "btts": 0.627
+      },
+      "market_probs": {
+        "home": 0.3717,
+        "draw": 0.2468,
+        "away": 0.3815,
+        "over": 0.6588,
+        "under": 0.3412
+      },
+      "base_probs": {
+        "home": 0.3882,
+        "draw": 0.2481,
+        "away": 0.3637,
+        "over": 0.6357,
+        "under": 0.3643
+      },
+      "final_probs": {
+        "home": 0.3882,
+        "draw": 0.2481,
+        "away": 0.3637,
+        "over": 0.6357,
+        "under": 0.3643
       },
       "final_candidates": [
         {
           "market": "h2h",
           "side": "home",
           "label": "П1",
-          "price": 5.6,
+          "price": 2.68,
           "book": "Betfair",
-          "avg_price": 5.056,
-          "prob": 0.2127,
-          "edge": 0.1911
-        },
-        {
-          "market": "h2h",
-          "side": "draw",
-          "label": "Нічия",
-          "price": 4.4,
-          "book": "Betfair",
-          "avg_price": 4.206,
-          "prob": 0.2372,
-          "edge": 0.0437
+          "avg_price": 2.553,
+          "prob": 0.3882,
+          "edge": 0.0404
         },
         {
           "market": "totals",
           "side": "under",
           "label": "ТМ 2.5",
-          "price": 2.4,
-          "book": "Matchbook",
-          "avg_price": 2.281,
-          "prob": 0.4325,
-          "edge": 0.038
+          "price": 2.8,
+          "book": "Betsson",
+          "avg_price": 2.79,
+          "prob": 0.3643,
+          "edge": 0.02
         },
         {
-          "market": "totals",
-          "side": "over",
-          "label": "ТБ 2.5",
-          "price": 1.69,
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 4.06,
           "book": "1xBet",
-          "avg_price": 1.618,
-          "prob": 0.5675,
-          "edge": -0.0409
+          "avg_price": 3.844,
+          "prob": 0.2481,
+          "edge": 0.0073
         },
         {
           "market": "h2h",
           "side": "away",
           "label": "П2",
-          "price": 1.69,
+          "price": 2.64,
+          "book": "Betfair",
+          "avg_price": 2.487,
+          "prob": 0.3637,
+          "edge": -0.0398
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.45,
+          "book": "Betsson",
+          "avg_price": 1.445,
+          "prob": 0.6357,
+          "edge": -0.0782
+        }
+      ],
+      "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
+      "verdict": "skip",
+      "priority": false
+    },
+    {
+      "id": "9c2249676e25040a6e28e430b8067ed3",
+      "league_name": "Англія — Прем'єр-ліга",
+      "commence_time": "2026-12-30T20:15:00Z",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "odds": {
+        "h2h": {
+          "home": {
+            "best": 5.5,
+            "book": "Unibet (SE)",
+            "avg": 4.977,
+            "n": 25
+          },
+          "draw": {
+            "best": 4.51,
+            "book": "1xBet",
+            "avg": 4.304,
+            "n": 25
+          },
+          "away": {
+            "best": 1.67,
+            "book": "Betfair",
+            "avg": 1.614,
+            "n": 25
+          }
+        },
+        "totals": {
+          "line": 2.5,
+          "over": {
+            "best": 1.66,
+            "book": "1xBet",
+            "avg": 1.589,
+            "n": 8
+          },
+          "under": {
+            "best": 2.42,
+            "book": "1xBet",
+            "avg": 2.31,
+            "n": 8
+          }
+        }
+      },
+      "expected_goals": {
+        "home": 1.32,
+        "away": 2.19
+      },
+      "likely_scores": [
+        {
+          "score": "1-2",
+          "p": 0.095
+        },
+        {
+          "score": "1-1",
+          "p": 0.092
+        },
+        {
+          "score": "0-2",
+          "p": 0.071
+        }
+      ],
+      "form": {
+        "home": [
+          {
+            "date": "2026-11-28",
+            "opponent": "Aston Villa",
+            "venue": "H",
+            "score": "2-2",
+            "result": "D"
+          },
+          {
+            "date": "2026-12-01",
+            "opponent": "Coventry",
+            "venue": "A",
+            "score": "0-2",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-05",
+            "opponent": "Leeds",
+            "venue": "A",
+            "score": "1-2",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-12",
+            "opponent": "Newcastle",
+            "venue": "H",
+            "score": "0-3",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-20",
+            "opponent": "Brighton",
+            "venue": "A",
+            "score": "0-4",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-26",
+            "opponent": "Brentford",
+            "venue": "H",
+            "score": "0-0",
+            "result": "D"
+          }
+        ],
+        "away": [
+          {
+            "date": "2026-11-27",
+            "opponent": "Nott'm Forest",
+            "venue": "A",
+            "score": "2-3",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-02",
+            "opponent": "Crystal Palace",
+            "venue": "H",
+            "score": "2-1",
+            "result": "W"
+          },
+          {
+            "date": "2026-12-05",
+            "opponent": "Liverpool",
+            "venue": "H",
+            "score": "3-0",
+            "result": "W"
+          },
+          {
+            "date": "2026-12-12",
+            "opponent": "Man City",
+            "venue": "A",
+            "score": "3-3",
+            "result": "D"
+          },
+          {
+            "date": "2026-12-21",
+            "opponent": "Aston Villa",
+            "venue": "H",
+            "score": "0-2",
+            "result": "L"
+          },
+          {
+            "date": "2026-12-27",
+            "opponent": "Coventry",
+            "venue": "A",
+            "score": "3-1",
+            "result": "W"
+          }
+        ]
+      },
+      "h2h": [
+        {
+          "date": "2024-12-30",
+          "home": "Ipswich",
+          "away": "Chelsea",
+          "score": "2-0"
+        },
+        {
+          "date": "2025-04-13",
+          "home": "Chelsea",
+          "away": "Ipswich",
+          "score": "2-2"
+        }
+      ],
+      "news": [
+        {
+          "title": "Fofana apologies to Chelsea fans: 'I never tried to disrespect the club'",
+          "summary": "Wesley Fofana has apologised to Chelsea supporters after facing an angry backlash to an unauthorised interview in which he appeared to joke about the club's Carabao Cup exit.",
+          "link": "https://www.espn.com/soccer/story/_/id/50909494/wesley-fofana-chelsea-zack-nani",
+          "published": "2026-12-29T14:17:49+00:00",
+          "source": "www.espn.com - SOCCER"
+        },
+        {
+          "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
+          "summary": "Chelsea defender Wesley Fofana apologises to fans, saying it was a \"mistake to stay quiet\" following a controversial interview with a YouTuber last month.",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T14:17:07+00:00",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
+          "summary": "Defender acknowledges his comments were ‘a mistake’ ‘I need to say sorry to the fans, sorry to the club’ Wesley Fofana has apologised to Chelsea’s fans for an interview in which he appeared to joke about missing a penalty against Liverpool and revealed he almost quit football before his agents pointed out how much money was left on his contract. Fofana has been booed by Chelsea supporters since th",
+          "link": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview",
+          "published": "2026-12-29T13:30:54+00:00",
+          "source": "Football | The Guardian"
+        },
+        {
+          "title": "'My message was wrong': Fofana apologises to Chelsea fans over interview",
+          "summary": "Wesley Fofana has apologised to Chelsea fans for his controversial interview with a YouTuber.",
+          "link": "https://www.skysports.com/football/news/12040/13628325/wesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview",
+          "published": "2026-12-29T13:30:00+00:00",
+          "source": "SkySports | News"
+        },
+        {
+          "title": "Chelsea latest: Joao Pedro avoids serious knee injury",
+          "summary": "",
+          "link": "https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+          "published": "2026-12-29T12:19:00+00:00",
+          "source": "SkySports | News"
+        },
+        {
+          "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+          "summary": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-28T20:08:37+00:00",
+          "source": "BBC Sport"
+        },
+        {
+          "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
+          "summary": "Former West Brom manager wanted as O’Neil’s successor He hopes to bring Martin Drury from Huddersfield as No 2 Ipswich are in advanced talks with Carlos Corberán as they look for a head coach to spearhead their push for Premier League survival. The former Valencia and West Brom manager has emerged as the favourite to replace Gary O’Neil, who was fired on 20 December, after negotiations with Anthon",
+          "link": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
+          "published": "2026-12-28T17:54:04+00:00",
+          "source": "Football | The Guardian"
+        },
+        {
+          "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+          "summary": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T21:32:14+00:00",
+          "source": "BBC Sport"
+        }
+      ],
+      "model_probs": {
+        "home": 0.2207,
+        "draw": 0.2133,
+        "away": 0.566,
+        "over": 0.6819,
+        "under": 0.3181,
+        "btts": 0.6571
+      },
+      "market_probs": {
+        "home": 0.1908,
+        "draw": 0.2207,
+        "away": 0.5885,
+        "over": 0.5925,
+        "under": 0.4075
+      },
+      "base_probs": {
+        "home": 0.2028,
+        "draw": 0.2177,
+        "away": 0.5795,
+        "over": 0.6282,
+        "under": 0.3718
+      },
+      "final_probs": {
+        "home": 0.2028,
+        "draw": 0.2177,
+        "away": 0.5795,
+        "over": 0.6282,
+        "under": 0.3718
+      },
+      "final_candidates": [
+        {
+          "market": "h2h",
+          "side": "home",
+          "label": "П1",
+          "price": 5.5,
+          "book": "Unibet (SE)",
+          "avg_price": 4.977,
+          "prob": 0.2028,
+          "edge": 0.1154
+        },
+        {
+          "market": "totals",
+          "side": "over",
+          "label": "ТБ 2.5",
+          "price": 1.66,
           "book": "1xBet",
-          "avg_price": 1.627,
-          "prob": 0.5502,
-          "edge": -0.0702
+          "avg_price": 1.589,
+          "prob": 0.6282,
+          "edge": 0.0428
+        },
+        {
+          "market": "h2h",
+          "side": "draw",
+          "label": "Нічия",
+          "price": 4.51,
+          "book": "1xBet",
+          "avg_price": 4.304,
+          "prob": 0.2177,
+          "edge": -0.0182
+        },
+        {
+          "market": "h2h",
+          "side": "away",
+          "label": "П2",
+          "price": 1.67,
+          "book": "Betfair",
+          "avg_price": 1.614,
+          "prob": 0.5795,
+          "edge": -0.0322
+        },
+        {
+          "market": "totals",
+          "side": "under",
+          "label": "ТМ 2.5",
+          "price": 2.42,
+          "book": "1xBet",
+          "avg_price": 2.31,
+          "prob": 0.3718,
+          "edge": -0.1002
         }
       ],
       "ai_error": "Gemini API 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio",
